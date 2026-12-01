@@ -183,7 +183,7 @@
         '<div class="container footer-grid">' +
           '<div class="footer-brand">' +
             '<a href="index.html" class="footer-logo"><img src="img/logo-menu.png" alt="Muzano" width="720" height="505" loading="lazy"></a>' +
-            '<p>Servidor clássico de MU Online versão ' + esc(s.versao || '97D') + '. Experiência ' + esc(s.experiencia || '400x') + ', drop ' + esc(s.drop || '400%') + ' e level máximo ' + fmt(s.levelMaximo || 10000) + ', sem reset.</p>' +
+            '<p>Servidor clássico de MU Online versão ' + esc(s.versao || '97D') + '. Experiência ' + esc(s.experiencia || '400x') + ', drop ' + esc(s.drop || '40%') + ' e level máximo ' + fmt(s.levelMaximo || 10000) + ', sem reset.</p>' +
             '<div class="socials">' + redes + '</div>' +
           '</div>' +
           '<div class="footer-col">' +
@@ -194,7 +194,7 @@
             '<ul class="footer-info">' +
               '<li><span>Versão</span><b>' + esc(s.versao || '97D') + '</b></li>' +
               '<li><span>Experiência</span><b>' + esc(s.experiencia || '400x') + '</b></li>' +
-              '<li><span>Drop</span><b>' + esc(s.drop || '400%') + '</b></li>' +
+              '<li><span>Drop</span><b>' + esc(s.drop || '40%') + '</b></li>' +
               '<li><span>Level máximo</span><b>' + fmt(s.levelMaximo || 10000) + '</b></li>' +
               '<li><span>Reset</span><b>Sem reset</b></li>' +
             '</ul>' +

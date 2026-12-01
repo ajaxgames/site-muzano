@@ -4,7 +4,8 @@
 
   // Estatísticas do servidor
   API.get('servidor').then(s => {
-    document.getElementById('stat-online').textContent = fmt(s.online);
+    document.getElementById('stat-level').textContent = fmt(s.levelMaximo);
+    document.getElementById('stat-reset').textContent = s.reset ? 'Com reset' : 'Sem reset';
     document.getElementById('stat-exp').textContent = s.experiencia;
     document.getElementById('stat-drop').textContent = s.drop;
     document.getElementById('stat-versao').textContent = s.versao;

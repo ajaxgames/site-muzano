@@ -9,10 +9,9 @@ MUZANO_DATA.servidor = {
   nome: 'Muzano',
   versao: '97D',
   experiencia: '400x',
-  drop: '400%',
+  drop: '40%',
   levelMaximo: 10000,
   reset: false,                 // servidor sem reset
-  online: 1248,
   totalGuilds: 153,
   totalContas: 8742,
   fuso: 'America/Sao_Paulo',    // horários dos eventos são em Brasília

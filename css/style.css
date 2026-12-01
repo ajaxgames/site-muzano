@@ -565,6 +565,16 @@ button { cursor: pointer; }
 .stat small { display: block; font: 500 14px/1 var(--f-ui); text-transform: uppercase; letter-spacing: .03em; color: #f2eaea; }
 .stat strong { display: block; margin-top: 4px; font: 700 34px/1 var(--f-title); }
 
+/* Level máximo em destaque: coroa dourada + número vermelho metálico com brilho */
+.stat-ico--gold { color: var(--gold); filter: drop-shadow(0 0 8px rgba(255, 190, 40, .75)) drop-shadow(0 1px 1px #000); }
+.stat-ico--gold .ico { fill: rgba(255, 204, 46, .18); }
+.txt-glow { filter: drop-shadow(0 0 6px rgba(255, 40, 30, .75)); }
+.stat-sub {
+  display: block; margin-top: 5px;
+  font: italic 600 13px/1 var(--f-ui); text-transform: uppercase; letter-spacing: .08em;
+  color: var(--gold);
+}
+
 .home-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 30px; margin-top: 30px; align-items: start; }
 .home-grid .frame-head h2 { font-family: var(--f-ui); font-size: 22px; }
 
