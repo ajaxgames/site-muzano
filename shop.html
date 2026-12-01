@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Loja do Muzano 97D: plano VIP e pacotes de WCoin com entrega automática.">
+  <meta name="theme-color" content="#070304">
+  <title>Shop — Muzano 97D</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Roboto+Condensed:wght@400;500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="shop">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="hero hero--banner" aria-hidden="true"></section>
+
+    <div class="container">
+      <div class="layout-painel">
+        <!-- ===== Lateral ===== -->
+        <aside class="lateral">
+          <section class="frame frame--ornate" aria-labelledby="t-conta">
+            <div class="frame-head"><i data-icon="sliders"></i><h2 id="t-conta">Minha Conta</h2></div>
+            <div class="conta-card" id="conta-card"></div>
+            <ul class="conta-menu">
+              <li><a href="#" data-painel="suporte"><i data-icon="headset"></i>Suporte</a></li>
+              <li><a href="#" class="is-active" data-painel="comprar"><i data-icon="cart"></i>Loja</a></li>
+              <li><a href="#" data-painel="resumo"><i data-icon="receipt"></i>Minhas Compras</a></li>
+              <li><a href="conta.html"><i data-icon="user"></i>Minha Conta</a></li>
+              <li><a href="#" data-painel="personagens"><i data-icon="users"></i>Meus Personagens</a></li>
+            </ul>
+          </section>
+
+          <section class="frame frame--ornate" aria-labelledby="t-info">
+            <div class="frame-head"><i data-icon="info"></i><h2 id="t-info">Informações</h2></div>
+            <ul class="info-lista" id="info-lista"></ul>
+          </section>
+
+          <section class="frame frame--ornate" aria-labelledby="t-equipe">
+            <div class="frame-head"><i data-icon="user"></i><h2 id="t-equipe">Equipe</h2></div>
+            <ul class="equipe-lista" id="equipe-lista"></ul>
+          </section>
+        </aside>
+
+        <!-- ===== Loja ===== -->
+        <section class="frame frame--ornate" aria-labelledby="t-loja">
+          <div class="frame-head"><i data-icon="cart"></i><h2 id="t-loja">Loja</h2></div>
+
+          <div class="loja-tabs" role="tablist" aria-label="Seções da loja">
+            <button class="loja-tab" type="button" role="tab" data-painel="resumo" aria-selected="false"><i data-icon="grid"></i>Resumo</button>
+            <button class="loja-tab" type="button" role="tab" data-painel="pagamento" aria-selected="false"><i data-icon="card"></i>Pagamento</button>
+            <button class="loja-tab is-active" type="button" role="tab" data-painel="comprar" aria-selected="true"><i data-icon="cart"></i>Comprar</button>
+          </div>
+
+          <!-- Comprar -->
+          <div class="loja-painel" data-painel="comprar">
+            <div class="loja-sec">
+              <h3 class="sec-title"><i data-icon="crown"></i>Plano VIP</h3>
+              <div class="frame frame--glow vip-box" id="vip-box"></div>
+            </div>
+
+            <div class="loja-sec">
+              <h3 class="sec-title"><i data-icon="coins"></i>Pacotes de WCoin</h3>
+              <div class="pacotes" id="pacotes"></div>
+            </div>
+
+            <div class="loja-sec">
+              <h3 class="sec-title"><i data-icon="sliders"></i>Quantidade Personalizada</h3>
+              <p class="custom-desc">Escolha a quantidade de WCoin que deseja comprar.</p>
+              <form class="custom-row" id="form-custom" novalidate>
+                <label class="input">
+                  <img src="img/shop/moedas.png" alt="" width="48" height="38">
+                  <span class="sr-only">Quantidade de WCoin</span>
+                  <input type="text" inputmode="numeric" id="custom-qtd" placeholder="Digite a quantidade" autocomplete="off">
+                </label>
+                <div class="custom-total" aria-live="polite">Total: <b id="custom-total">R$ 0,00</b></div>
+                <button class="btn-orn" type="submit"><i data-icon="cart"></i>Comprar</button>
+              </form>
+              <small class="field-dica" id="custom-dica"></small>
+            </div>
+
+            <div class="garantias">
+              <div class="frame garantia">
+                <img src="img/shop/icone-escudo.png" alt="" width="68" height="68">
+                <div><strong>Pagamento Protegido</strong><p>Seus dados sempre seguros com criptografia de ponta.</p></div>
+              </div>
+              <div class="frame garantia">
+                <img src="img/shop/icone-raio.png" alt="" width="68" height="68">
+                <div><strong>Entrega Automática</strong><p>Seu WCoin é liberado na hora, direto na sua conta.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Resumo / Minhas compras -->
+          <div class="loja-painel" data-painel="resumo" hidden>
+            <div class="resumo-cards" id="resumo-cards"></div>
+            <h3 class="sec-title"><i data-icon="receipt"></i>Minhas Compras</h3>
+            <div style="overflow-x:auto">
+              <table class="tabela-simples">
+                <thead><tr><th>Pedido</th><th>Item</th><th>Valor</th><th>Data</th><th>Status</th></tr></thead>
+                <tbody id="compras"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Pagamento -->
+          <div class="loja-painel" data-painel="pagamento" hidden>
+            <h3 class="sec-title"><i data-icon="card"></i>Formas de Pagamento</h3>
+            <div class="pag-lista" id="pag-lista"></div>
+            <p style="margin-top:20px;color:var(--muted)">Após a confirmação do pagamento, o VIP ou os WCoin são creditados automaticamente na conta logada. Em caso de dúvida, fale com o Suporte.</p>
+          </div>
+
+          <!-- Personagens -->
+          <div class="loja-painel" data-painel="personagens" hidden>
+            <h3 class="sec-title"><i data-icon="users"></i>Meus Personagens</h3>
+            <table class="tabela-simples">
+              <thead><tr><th>Personagem</th><th>Classe</th><th>Level</th></tr></thead>
+              <tbody id="personagens"></tbody>
+            </table>
+          </div>
+
+          <!-- Suporte -->
+          <div class="loja-painel" data-painel="suporte" hidden>
+            <h3 class="sec-title"><i data-icon="headset"></i>Suporte</h3>
+            <p>Precisa de ajuda com uma compra, sua conta ou um bug? Fale com a equipe pelo Discord oficial: a resposta costuma sair em poucos minutos.</p>
+            <a class="btn btn--discord" id="btn-suporte" href="#" target="_blank" rel="noopener"><i data-icon="discord"></i>Abrir ticket no Discord</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="data/servidor.js"></script>
+  <script src="data/shop.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

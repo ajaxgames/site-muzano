@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Notícias, eventos e patch notes do Muzano 97D.">
+  <meta name="theme-color" content="#070304">
+  <title>Notícias — Muzano 97D</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Roboto+Condensed:wght@400;500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="noticias">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="hero hero--banner" aria-hidden="true"></section>
+
+    <div class="container">
+      <div class="layout-painel">
+        <aside class="lateral">
+          <section class="frame frame--ornate nt-side" aria-labelledby="t-side">
+            <div class="frame-head"><i data-icon="news"></i><h2 id="t-side">Notícias</h2></div>
+            <div class="nt-tabs" role="tablist" aria-label="Tipo">
+              <button class="nt-tab is-active" type="button" role="tab" aria-selected="true" data-tipo="noticia">Notícias</button>
+              <button class="nt-tab" type="button" role="tab" aria-selected="false" data-tipo="patch"><i data-icon="gear"></i>Patch Notes</button>
+            </div>
+            <div id="nt-meses"></div>
+          </section>
+        </aside>
+
+        <section class="frame nt-main" aria-labelledby="t-pag">
+          <nav class="migalha" aria-label="Você está em">
+            <a class="home" href="index.html"><i data-icon="home"></i>Início</a><i data-icon="chevronRight"></i><b id="migalha-atual">Notícias</b>
+          </nav>
+          <h1 class="nt-titulo-pag" id="t-pag"><span class="txt-silver">Últimas </span><span class="txt-red">Notícias</span></h1>
+          <p class="nt-sub" id="nt-sub">Fique por dentro de tudo o que acontece no MUZANO.</p>
+          <div id="nt-conteudo"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="data/servidor.js"></script>
+  <script src="data/noticias.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/noticias.js"></script>
+</body>
+</html>

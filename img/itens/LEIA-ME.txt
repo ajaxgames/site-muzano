@@ -1,0 +1,16 @@
+IMAGENS DOS ITENS DO SHOP
+=========================
+
+Para usar a imagem real de um item, coloque um arquivo .png nesta pasta
+(img/itens) com o MESMO NOME do ícone padrão. Exemplo:
+
+  img/itens/wings-of-dragon.png   -> substitui img/itens/padrao/wings-of-dragon.svg
+
+Enquanto o .png não existir, o site mostra o ícone padrão da pasta "padrao".
+O nome de cada item é o campo "id" em js/data.js (lista "shop").
+
+Item novo: crie a entrada em js/data.js com um "id" novo e coloque o arquivo
+img/itens/<id>.png. Se preferir outro nome ou formato (.webp, .jpg), preencha
+o campo "img" do item, por exemplo:  img: 'img/itens/minha-asa.webp'
+
+Dica: use PNG com fundo transparente, quadrado (ex.: 256x256).

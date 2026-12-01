@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".42" stop-color="#b9c1cd"/><stop offset=".58" stop-color="#5f6775"/><stop offset="1" stop-color="#d6dce6"/></linearGradient><linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5363"/><stop offset=".5" stop-color="#d0122a"/><stop offset="1" stop-color="#5c0510"/></linearGradient><linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1d20"/><stop offset="1" stop-color="#0b0708"/></linearGradient><radialGradient id="gl"><stop offset="0" stop-color="#ff2b3d" stop-opacity=".6"/><stop offset="1" stop-color="#ff2b3d" stop-opacity="0"/></radialGradient><radialGradient id="eye"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#ff3346"/><stop offset="1" stop-color="#ff1a2e" stop-opacity="0"/></radialGradient></defs><circle cx="100" cy="92" r="86" fill="url(#gl)"/>
+<path d="M160 36 V200" stroke="url(#s)" stroke-width="7" stroke-linecap="round"/>
+<circle cx="160" cy="34" r="22" fill="url(#gl)"/><circle cx="160" cy="34" r="11" fill="url(#r)" stroke="#140709" stroke-width="2" stroke-linejoin="round"/>
+<path d="M148 50 Q160 40 172 50 L166 58 H154Z" fill="url(#s)" stroke="#140709" stroke-width="2" stroke-linejoin="round"/>
+<path d="M22 200 Q30 150 100 138 Q170 150 178 200Z" fill="#3c0912" stroke="#140709" stroke-width="2" stroke-linejoin="round"/>
+<path d="M100 138 L84 200 M100 138 L116 200" stroke="url(#s)" stroke-width="4"/>
+<path d="M52 146 Q44 70 100 34 Q156 70 148 146 Q124 128 100 128 Q76 128 52 146Z" fill="url(#d)" stroke="url(#s)" stroke-width="4" stroke-linejoin="round"/>
+<path d="M68 132 Q66 82 100 66 Q134 82 132 132 Q116 122 100 122 Q84 122 68 132Z" fill="#060304"/>
+<path d="M84 76 L100 68 L116 76 L100 84Z" fill="url(#r)" stroke="#140709" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="88" cy="100" rx="9" ry="5" fill="url(#eye)"/><ellipse cx="112" cy="100" rx="9" ry="5" fill="url(#eye)"/>
+</svg>

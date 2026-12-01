@@ -1,0 +1,5 @@
+Musica ambiente (opcional)
+
+Coloque aqui um arquivo chamado ambiente.mp3 para usar sua propria musica.
+Se o arquivo nao existir, o site toca uma trilha medieval gerada pelo proprio navegador.
+A musica so comeca quando o visitante clica no botao "Musica" (canto inferior esquerdo).

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Entre na sua conta ou crie uma conta grátis no Muzano 97D.">
+  <meta name="theme-color" content="#070304">
+  <title>Minha Conta — Muzano 97D</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Roboto+Condensed:wght@400;500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="conta">
+  <div id="site-header"></div>
+
+  <main class="hero login-hero">
+    <div class="login-wrap">
+      <div class="login-intro">
+        <p class="login-kicker">Sua jornada começa aqui</p>
+        <h1><span class="txt-silver">BEM-VINDO A </span><span class="txt-red">MUZANO</span></h1>
+        <p>Entre na sua conta para acessar o painel, comprar no Shop e acompanhar seus personagens.</p>
+        <ul class="beneficios">
+          <li><span class="hex"><i data-icon="gift"></i></span>Kit inicial grátis para novos jogadores</li>
+          <li><span class="hex"><i data-icon="shield"></i></span>Conta protegida por código pessoal</li>
+          <li><span class="hex"><i data-icon="trophy"></i></span>Prêmios semanais no ranking</li>
+        </ul>
+      </div>
+
+      <section class="frame frame--ornate frame--glow login-box" aria-label="Acesso à conta">
+        <div id="logado" class="logado" hidden></div>
+
+        <div id="acesso">
+          <div class="login-tabs" role="tablist" aria-label="Acesso">
+            <button class="login-tab is-active" type="button" role="tab" id="tab-entrar" aria-controls="form-entrar" aria-selected="true"><i data-icon="user"></i>Entrar</button>
+            <button class="login-tab" type="button" role="tab" id="tab-criar" aria-controls="form-criar" aria-selected="false"><i data-icon="userplus"></i>Criar conta</button>
+          </div>
+
+          <!-- ENTRAR -->
+          <form class="login-form" id="form-entrar" role="tabpanel" aria-labelledby="tab-entrar" novalidate>
+            <label class="field">
+              <span>Usuário</span>
+              <span class="input"><i data-icon="user"></i><input name="usuario" type="text" placeholder="Seu login" autocomplete="username" maxlength="10" required></span>
+              <small class="field-erro" data-erro="usuario"></small>
+            </label>
+            <label class="field">
+              <span>Senha</span>
+              <span class="input"><i data-icon="lock"></i><input name="senha" type="password" placeholder="Sua senha" autocomplete="current-password" maxlength="10" required><button class="olho" type="button" aria-label="Mostrar senha"><i data-icon="eye"></i></button></span>
+              <small class="field-erro" data-erro="senha"></small>
+            </label>
+            <div class="login-linha">
+              <label class="check"><input type="checkbox" name="lembrar">Lembrar de mim</label>
+              <a class="link-red" href="#" id="esqueci">Esqueci minha senha?</a>
+            </div>
+            <button class="btn-orn btn-orn--serif" type="submit">Entrar</button>
+            <div class="ou">ou</div>
+            <p class="login-rodape">Ainda não tem conta? <button class="link-red" type="button" data-ir="criar">Cadastre-se grátis</button></p>
+          </form>
+
+          <!-- CRIAR CONTA -->
+          <form class="login-form" id="form-criar" role="tabpanel" aria-labelledby="tab-criar" novalidate hidden>
+            <div class="grid-2">
+              <label class="field">
+                <span>Usuário</span>
+                <span class="input"><i data-icon="user"></i><input name="usuario" type="text" placeholder="De 4 a 10 caracteres" autocomplete="username" maxlength="10" required></span>
+                <small class="field-erro" data-erro="usuario"></small>
+              </label>
+              <label class="field">
+                <span>E-mail</span>
+                <span class="input"><i data-icon="mail"></i><input name="email" type="email" placeholder="seu@email.com" autocomplete="email" required></span>
+                <small class="field-erro" data-erro="email"></small>
+              </label>
+              <label class="field">
+                <span>Senha</span>
+                <span class="input"><i data-icon="lock"></i><input name="senha" type="password" placeholder="De 4 a 10 caracteres" autocomplete="new-password" maxlength="10" required><button class="olho" type="button" aria-label="Mostrar senha"><i data-icon="eye"></i></button></span>
+                <small class="field-erro" data-erro="senha"></small>
+              </label>
+              <label class="field">
+                <span>Confirmar senha</span>
+                <span class="input"><i data-icon="lock"></i><input name="confirmar" type="password" placeholder="Repita a senha" autocomplete="new-password" maxlength="10" required><button class="olho" type="button" aria-label="Mostrar senha"><i data-icon="eye"></i></button></span>
+                <small class="field-erro" data-erro="confirmar"></small>
+              </label>
+            </div>
+            <label class="field">
+              <span>Código pessoal</span>
+              <span class="input"><i data-icon="key"></i><input name="codigo" type="text" inputmode="numeric" pattern="[0-9]{7}" placeholder="7 números" maxlength="7" autocomplete="off" required></span>
+              <small class="field-dica">Usado para apagar personagens e recuperar a conta. Guarde em lugar seguro.</small>
+              <small class="field-erro" data-erro="codigo"></small>
+            </label>
+            <div class="field">
+              <label class="check"><input type="checkbox" name="termos" required><span>Li e aceito os <a class="link-red" href="#" id="ver-termos">termos de uso</a> e as regras do servidor.</span></label>
+              <small class="field-erro" data-erro="termos"></small>
+            </div>
+            <button class="btn-orn btn-orn--serif longo" type="submit">Criar minha conta</button>
+            <div class="ou">ou</div>
+            <p class="login-rodape">Já tem conta? <button class="link-red" type="button" data-ir="entrar">Entrar</button></p>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="data/servidor.js"></script>
+  <script src="data/shop.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/conta.js"></script>
+</body>
+</html>

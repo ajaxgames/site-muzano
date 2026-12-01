@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Baixe o cliente do Muzano 97D, o patch de atualização e os programas necessários.">
+  <meta name="theme-color" content="#070304">
+  <title>Download — Muzano 97D</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Roboto+Condensed:wght@400;500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="download">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="hero hero--page">
+      <div class="hero-texto">
+        <h1 class="titulo-grande"><span class="txt-silver">BAIXE O </span><span class="txt-red">CLIENTE</span></h1>
+        <span class="divisor"></span>
+        <p>Instale em poucos minutos e entre no MUZANO hoje mesmo.</p>
+      </div>
+    </section>
+
+    <div class="container container--wide">
+      <div class="dl-grid-1">
+        <section class="frame frame--ornate" aria-labelledby="t-cliente">
+          <div class="frame-head"><i data-icon="download"></i><h2 id="t-cliente">Cliente Completo</h2></div>
+          <div class="dl-cliente" id="dl-cliente"></div>
+        </section>
+
+        <section class="frame frame--ornate" aria-labelledby="t-patch">
+          <div class="frame-head"><i data-icon="refresh"></i><h2 id="t-patch">Patch de Atualização</h2></div>
+          <div class="dl-patch" id="dl-patch"></div>
+        </section>
+
+        <section class="frame frame--ornate" aria-labelledby="t-instalar">
+          <div class="frame-head"><i data-icon="gear"></i><h2 id="t-instalar">Como Instalar</h2></div>
+          <ol class="passos" id="passos"></ol>
+        </section>
+      </div>
+
+      <div class="dl-grid-2">
+        <section class="frame frame--ornate" aria-labelledby="t-req">
+          <div class="frame-head"><i data-icon="monitor"></i><h2 id="t-req">Requisitos do Sistema</h2></div>
+          <div class="req-wrap">
+            <table class="req-table">
+              <thead>
+                <tr><th>Componente</th><th>Mínimo <small>(roda o jogo)</small></th><th class="rec">Recomendado<br><small>(melhor experiência)</small></th></tr>
+              </thead>
+              <tbody id="requisitos"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="frame frame--ornate" aria-labelledby="t-prog">
+          <div class="frame-head"><i data-icon="layers"></i><h2 id="t-prog">Programas Necessários</h2></div>
+          <ul class="programas" id="programas"></ul>
+        </section>
+
+        <section class="frame frame--ornate" aria-labelledby="t-launcher">
+          <div class="frame-head"><i data-icon="monitor"></i><h2 id="t-launcher">Prévia do Launcher</h2></div>
+          <div class="launcher"><img id="launcher" src="img/download/previa-launcher.png" alt="Prévia do launcher do Muzano" loading="lazy"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="data/servidor.js"></script>
+  <script src="data/download.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/download.js"></script>
+</body>
+</html>
