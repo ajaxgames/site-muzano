@@ -75,12 +75,12 @@
       '<img src="' + esc(c.avatar) + '" alt="">' +
       '<div>' +
         '<p class="conta-ola">Olá, <span class="c-red">' + esc(nome) + '</span></p>' +
-        '<div class="conta-linha">' + icon('coins') + 'Saldo: <b>' + fmt(c.saldo) + '</b> WCoin</div>' +
+        '<div class="conta-linha">' + icon('coins') + 'Saldo: <b>' + brl(c.saldo) + '</b></div>' +
         '<div class="conta-linha">' + icon('crown') + 'Status: ' + (c.vip && c.vip.ativo ? '<b class="c-red">VIP (' + c.vip.diasRestantes + ' dias)</b>' : '<b>Free</b>') + '</div>' +
       '</div>';
 
     document.getElementById('resumo-cards').innerHTML =
-      '<div class="frame resumo-card"><small>Saldo</small><strong>' + fmt(c.saldo) + ' WCoin</strong></div>' +
+      '<div class="frame resumo-card"><small>Saldo</small><strong>' + brl(c.saldo) + '</strong></div>' +
       '<div class="frame resumo-card"><small>Status</small><strong>' + (c.vip && c.vip.ativo ? 'VIP · ' + c.vip.diasRestantes + ' dias' : 'Free') + '</strong></div>' +
       '<div class="frame resumo-card"><small>Compras</small><strong>' + c.compras.length + '</strong></div>';
 
@@ -134,22 +134,21 @@
     document.getElementById('vip-beneficios').addEventListener('click', beneficiosVip);
     document.getElementById('vip-comprar').addEventListener('click', () => comprar(v.nome, v.preco));
 
-    document.getElementById('pacotes').innerHTML = shop.pacotes.map(p => {
-      const total = Math.round(p.quantidade * (1 + p.bonus / 100));
-      return '<article class="frame frame--glow pacote">' +
+    // Pacotes de saldo: 1 para 1, o valor pago é o valor recebido
+    document.getElementById('pacotes').innerHTML = shop.pacotes.map(p =>
+      '<article class="frame frame--glow pacote">' +
         '<img src="' + esc(p.imagem) + '" alt="" loading="lazy" width="148" height="96">' +
-        '<h4>' + fmt(p.quantidade) + ' WCoin</h4>' +
-        '<span class="bonus">Bônus <b>+' + p.bonus + '%</b></span>' +
-        '<small>Total: ' + fmt(total) + ' WCoin</small>' +
-        '<strong class="preco">' + brl(p.preco) + '</strong>' +
+        '<h4>' + brl(p.valor) + ' de saldo</h4>' +
+        '<small>Você paga</small>' +
+        '<strong class="preco">' + brl(p.valor) + '</strong>' +
         '<button class="btn" type="button" data-pacote="' + esc(p.id) + '">' + icon('cart') + 'Comprar</button>' +
-      '</article>';
-    }).join('');
+      '</article>'
+    ).join('');
     document.getElementById('pacotes').addEventListener('click', e => {
       const b = e.target.closest('[data-pacote]');
       if (!b) return;
       const p = shop.pacotes.find(x => x.id === b.dataset.pacote);
-      comprar(fmt(p.quantidade) + ' WCoin (+' + p.bonus + '%)', p.preco);
+      comprar('Saldo de ' + brl(p.valor), p.valor);
     });
 
     document.getElementById('pag-lista').innerHTML = shop.formasPagamento.map(f =>
@@ -157,29 +156,45 @@
       '<strong>' + esc(f.nome) + '</strong><small>' + esc(f.detalhe) + '</small></div>'
     ).join('');
 
-    // Quantidade personalizada
+    // Valor personalizado em reais, 1 para 1 (aceita centavos: "15,50")
     const cfg = shop.personalizado;
-    const qtd = document.getElementById('custom-qtd');
+    const campo = document.getElementById('custom-qtd');
     const totalEl = document.getElementById('custom-total');
     const dica = document.getElementById('custom-dica');
-    dica.textContent = 'Mínimo ' + fmt(cfg.minimo) + ' e máximo ' + fmt(cfg.maximo) + ' WCoin · ' + brl(cfg.precoPor1000) + ' a cada 1.000 WCoin.';
-    const ler = () => Number(qtd.value.replace(/\D/g, '')) || 0;
-    qtd.addEventListener('input', () => {
-      const n = Math.min(ler(), cfg.maximo);
-      qtd.value = n ? fmt(n) : '';
-      totalEl.textContent = brl(n / 1000 * cfg.precoPor1000);
-      qtd.closest('.input').classList.remove('is-erro');
+    const regra = 'Mínimo ' + brl(cfg.minimo) + ' e máximo ' + brl(cfg.maximo) + ' · 1 para 1: cada R$ 1,00 pago vira R$ 1,00 de saldo.';
+    dica.textContent = regra;
+
+    // "1.000,50" -> 1000.5 (ponto = milhar, vírgula = centavos); "10.50" também vale 10,50
+    const ler = () => {
+      let v = campo.value;
+      if (v.indexOf(',') < 0 && /\.\d{1,2}$/.test(v)) v = v.replace(/\.(?=\d{1,2}$)/, ',');
+      const n = Number(v.replace(/\./g, '').replace(',', '.'));
+      return Number.isFinite(n) ? Math.round(n * 100) / 100 : 0;
+    };
+    campo.addEventListener('input', () => {
+      // só números, um ponto de milhar opcional e uma vírgula com até 2 casas
+      let v = campo.value.replace(/[^\d.,]/g, '');
+      const virgula = v.indexOf(',');
+      if (virgula >= 0) v = v.slice(0, virgula + 1) + v.slice(virgula + 1).replace(/[.,]/g, '').slice(0, 2);
+      if (v !== campo.value) campo.value = v;
+      if (ler() > cfg.maximo) campo.value = fmt(cfg.maximo);
+
+      const n = ler();
+      totalEl.textContent = brl(n);
+      dica.textContent = n >= cfg.minimo ? 'Você paga ' + brl(n) + ' e recebe ' + brl(n) + ' de saldo.'
+        : n > 0 ? 'O valor mínimo é ' + brl(cfg.minimo) + '.' : regra;
+      campo.closest('.input').classList.remove('is-erro');
     });
     document.getElementById('form-custom').addEventListener('submit', e => {
       e.preventDefault();
       const n = ler();
-      if (n < cfg.minimo) {
-        qtd.closest('.input').classList.add('is-erro');
-        toast('A quantidade mínima é ' + fmt(cfg.minimo) + ' WCoin.', 'erro');
-        qtd.focus();
+      if (n < cfg.minimo || n > cfg.maximo) {
+        campo.closest('.input').classList.add('is-erro');
+        toast('Digite um valor entre ' + brl(cfg.minimo) + ' e ' + brl(cfg.maximo) + '.', 'erro');
+        campo.focus();
         return;
       }
-      comprar(fmt(n) + ' WCoin', n / 1000 * cfg.precoPor1000);
+      comprar('Saldo de ' + brl(n), n);
     });
   }
 

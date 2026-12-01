@@ -805,8 +805,6 @@ button { cursor: pointer; }
 .pacote:hover { transform: translateY(-3px); box-shadow: 0 0 0 1px #000, 0 0 28px rgba(255, 30, 30, .45), inset 0 0 26px rgba(255, 0, 0, .15); }
 .pacote img { width: 100%; max-width: 150px; aspect-ratio: 148/96; object-fit: cover; }
 .pacote h4 { margin: 6px 0 4px; font: 700 19px/1.1 var(--f-ui); }
-.pacote .bonus { display: inline-block; padding: 3px 14px; margin-bottom: 6px; font: 700 15px/1.2 var(--f-ui); color: #fff; background: linear-gradient(180deg, #b0080d, #5e0306); border: 1px solid #ff5a50; clip-path: polygon(8px 0, calc(100% - 8px) 0, 100% 50%, calc(100% - 8px) 100%, 8px 100%, 0 50%); }
-.pacote .bonus b { color: var(--gold); }
 .pacote small { font-size: 13px; color: #ddd; }
 .pacote .preco { display: block; margin: 6px 0 8px; font: 700 22px/1 var(--f-ui); color: var(--gold); }
 .pacote .btn { width: 100%; max-width: 150px; margin-top: auto; }
@@ -815,6 +813,8 @@ button { cursor: pointer; }
 .custom-row { display: grid; grid-template-columns: 1.2fr .85fr auto; gap: 14px; align-items: center; }
 .custom-row .input { height: 44px; }
 .custom-row .input img { width: 32px; margin-left: 8px; }
+.input-prefixo { margin-left: 8px; font: 700 18px/1 var(--f-ui); color: var(--gold); }
+.custom-row .input input { padding-left: 6px; }
 .custom-total { display: flex; align-items: center; justify-content: center; gap: 14px; height: 44px; padding: 0 14px; font: 700 19px/1 var(--f-ui); background: rgba(80, 0, 0, .35); border: 1px solid var(--red-line); border-radius: 4px; white-space: nowrap; }
 .custom-total b { color: var(--gold); }
 .custom-row .btn-orn { width: 210px; font-size: 19px; }

@@ -2,7 +2,8 @@
    MUZANO — Shop / painel do jogador (exemplo)
    Rotas sugeridas da API:
      GET  /conta            -> dados do jogador logado
-     GET  /shop             -> vip, pacotes e preço por WCoin
+     GET  /shop             -> vip, pacotes de saldo e limites do valor personalizado
+   Saldo em reais, sempre 1 para 1: cada R$ 1,00 pago vira R$ 1,00 de saldo.
      GET  /equipe           -> equipe do servidor
      POST /shop/pedido      -> cria o pedido de pagamento
    ========================================================== */
@@ -11,7 +12,7 @@ window.MUZANO_DATA = window.MUZANO_DATA || {};
 MUZANO_DATA.conta = {
   usuario: 'ajax',
   avatar: 'img/shop/avatar-conta.png',
-  saldo: 5000,
+  saldo: 50.00,                 // em reais (R$)
   vip: { ativo: true, diasRestantes: 30 },
   personagens: [
     { nome: 'AjaxBK', classe: 'Blade Knight', level: 10000 },
@@ -19,13 +20,12 @@ MUZANO_DATA.conta = {
   ],
   compras: [
     { pedido: '#10482', item: 'VIP - 30 dias', valor: 25.00, data: '2026-11-02', status: 'Aprovado' },
-    { pedido: '#10311', item: '200.000 WCoin', valor: 40.00, data: '2026-10-18', status: 'Aprovado' },
-    { pedido: '#10077', item: '100.000 WCoin', valor: 25.00, data: '2026-09-30', status: 'Aprovado' }
+    { pedido: '#10311', item: 'Saldo de R$ 50,00', valor: 50.00, data: '2026-10-18', status: 'Aprovado' },
+    { pedido: '#10077', item: 'Saldo de R$ 20,00', valor: 20.00, data: '2026-09-30', status: 'Aprovado' }
   ]
 };
 
 MUZANO_DATA.shop = {
-  moeda: 'WCoin',
   vip: {
     nome: 'VIP - 30 DIAS',
     dias: 30,
@@ -41,16 +41,17 @@ MUZANO_DATA.shop = {
       'Tag VIP no ranking'
     ]
   },
+  // valor = quanto o jogador paga = quanto recebe de saldo (1 para 1, sem bônus)
   pacotes: [
-    { id: 'wc-100k', quantidade: 100000, bonus: 10, preco: 25.00,  imagem: 'img/shop/wcoin-100k.png' },
-    { id: 'wc-200k', quantidade: 200000, bonus: 15, preco: 40.00,  imagem: 'img/shop/wcoin-200k.png' },
-    { id: 'wc-300k', quantidade: 300000, bonus: 20, preco: 70.00,  imagem: 'img/shop/wcoin-300k.png' },
-    { id: 'wc-500k', quantidade: 500000, bonus: 25, preco: 120.00, imagem: 'img/shop/wcoin-500k.png' }
+    { id: 'saldo-20',  valor: 20.00,  imagem: 'img/shop/saldo-20.png' },
+    { id: 'saldo-50',  valor: 50.00,  imagem: 'img/shop/saldo-50.png' },
+    { id: 'saldo-100', valor: 100.00, imagem: 'img/shop/saldo-100.png' },
+    { id: 'saldo-200', valor: 200.00, imagem: 'img/shop/saldo-200.png' }
   ],
+  // valor personalizado em reais, também 1 para 1
   personalizado: {
-    precoPor1000: 0.25,   // R$ 0,25 a cada 1.000 WCoin
-    minimo: 10000,
-    maximo: 2000000
+    minimo: 1.00,
+    maximo: 1000.00
   },
   formasPagamento: [
     { id: 'pix', nome: 'Pix', detalhe: 'Aprovação imediata' },

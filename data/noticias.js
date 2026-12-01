@@ -34,23 +34,23 @@ MUZANO_DATA.noticias = [
           { nome: 'Box Invasão Dourada', imagem: 'img/noticias/recompensa-box.png' },
           { nome: 'Set Dourado (Exclusivo)', imagem: 'img/noticias/recompensa-set-dourado.png' },
           { nome: 'Armas Douradas (+15)', imagem: 'img/noticias/recompensa-armas.png' },
-          { nome: 'WCoin (Bônus)', imagem: 'img/noticias/recompensa-wcoin.png' },
+          { nome: 'Zen (Bônus)', imagem: 'img/noticias/recompensa-zen.png' },
           { nome: 'Jóias Especiais', imagem: 'img/noticias/recompensa-joias.png' },
           { nome: 'Itens de Evolução', imagem: 'img/noticias/recompensa-evolucao.png' }
         ] }
     ]
   },
   {
-    id: 'mega-promocao-wcoin',
-    titulo: 'Mega Promoção de WCoin',
+    id: 'promocoes-especiais-no-jogo',
+    titulo: 'Promoções Especiais Dentro do Jogo',
     tipo: 'noticia', categoria: 'promocao',
     data: '2026-11-25T12:00', autor: 'ADM Ajax',
     thumb: 'img/noticias/thumb-promocao.png',
-    resumo: 'Todos os pacotes de WCoin com bônus de até 25% durante esta semana.',
+    resumo: 'Descontos em Zen nos NPCs, Chaos Machine mais generosa e eventos com prêmios dobrados durante esta semana.',
     conteudo: [
-      { tipo: 'paragrafo', texto: 'Durante esta semana todos os pacotes de WCoin do Shop recebem <strong>bônus de até 25%</strong>. O bônus é creditado automaticamente na sua conta assim que o pagamento é confirmado.' },
-      { tipo: 'lista', icone: 'coins', titulo: 'Bônus por pacote', itens: ['100.000 WCoin: +10%', '200.000 WCoin: +15%', '300.000 WCoin: +20%', '500.000 WCoin: +25%'] },
-      { tipo: 'secao', icone: 'calendar', titulo: 'Validade', texto: 'A promoção vale de 25/11/2026 até 02/12/2026 às 23:59 (horário de Brasília).' }
+      { tipo: 'paragrafo', texto: 'Durante esta semana o MUZANO está com <strong>promoções especiais dentro do jogo</strong>. Não é preciso comprar nada: basta entrar e aproveitar.' },
+      { tipo: 'lista', icone: 'gift', titulo: 'O que está em promoção', itens: ['Poções e munição com 30% de desconto em Zen nos NPCs.', 'Chaos Machine com +10% de chance de sucesso nas combinações de asas.', 'Blood Castle e Devil Square com prêmios em dobro.', 'Golden Invasion com drop dobrado de Box of Kundun.'] },
+      { tipo: 'secao', icone: 'calendar', titulo: 'Validade', texto: 'As promoções valem de 25/11/2026 até 02/12/2026 às 23:59 (horário de Brasília).' }
     ]
   },
   {
@@ -67,16 +67,16 @@ MUZANO_DATA.noticias = [
     ]
   },
   {
-    id: 'novos-pacotes-wcoin',
-    titulo: 'Novos Pacotes de WCoin no Shop',
+    id: 'saldo-em-reais-no-shop',
+    titulo: 'Shop Agora com Saldo em Reais',
     tipo: 'noticia', categoria: 'novidade',
     data: '2026-11-15T15:00', autor: 'ADM Ajax',
     thumb: 'img/noticias/thumb-itens-shop.png',
-    resumo: 'Chegaram os pacotes de 300.000 e 500.000 WCoin, com bônus de até 25%.',
+    resumo: 'O saldo da loja agora é em reais, sempre 1 para 1: cada R$ 1,00 pago vira R$ 1,00 de saldo.',
     conteudo: [
-      { tipo: 'paragrafo', texto: 'O Shop ganhou <strong>novos pacotes de WCoin</strong>! Agora você pode comprar 300.000 e 500.000 WCoin com bônus maiores, além de escolher uma <strong>quantidade personalizada</strong>.' },
-      { tipo: 'lista', icone: 'coins', titulo: 'Pacotes disponíveis', itens: ['100.000 WCoin + 10% de bônus: R$ 25,00', '200.000 WCoin + 15% de bônus: R$ 40,00', '300.000 WCoin + 20% de bônus: R$ 70,00 (novo)', '500.000 WCoin + 25% de bônus: R$ 120,00 (novo)'] },
-      { tipo: 'secao', icone: 'bolt', titulo: 'Entrega automática', texto: 'O WCoin é creditado na conta logada assim que o pagamento é confirmado. O Shop vende apenas WCoin e o Plano VIP.' }
+      { tipo: 'paragrafo', texto: 'O Shop agora mostra o seu <strong>saldo em reais</strong>. A conversão é sempre <strong>1 para 1</strong>: cada R$ 1,00 pago vira R$ 1,00 de saldo, sem letras miúdas.' },
+      { tipo: 'lista', icone: 'coins', titulo: 'Pacotes disponíveis', itens: ['R$ 20,00 = R$ 20,00 de saldo', 'R$ 50,00 = R$ 50,00 de saldo', 'R$ 100,00 = R$ 100,00 de saldo', 'R$ 200,00 = R$ 200,00 de saldo', 'Valor personalizado: de R$ 1,00 a R$ 1.000,00'] },
+      { tipo: 'secao', icone: 'bolt', titulo: 'Entrega automática', texto: 'O saldo é creditado na conta logada assim que o pagamento é confirmado. O Shop vende saldo e o Plano VIP.' }
     ]
   },
   {
@@ -108,9 +108,9 @@ MUZANO_DATA.noticias = [
     tipo: 'noticia', categoria: 'novidade',
     data: '2026-10-10T16:00', autor: 'ADM Ajax',
     thumb: 'img/noticias/thumb-conquistas.png',
-    resumo: 'Complete desafios, ganhe títulos e receba WCoin como recompensa.',
+    resumo: 'Complete desafios, ganhe títulos e receba itens exclusivos como recompensa.',
     conteudo: [
-      { tipo: 'paragrafo', texto: 'Agora o MUZANO tem um sistema de conquistas! Complete desafios de level, PvP e eventos para receber títulos e WCoin.' },
+      { tipo: 'paragrafo', texto: 'Agora o MUZANO tem um sistema de conquistas! Complete desafios de level, PvP e eventos para receber títulos e itens exclusivos.' },
       { tipo: 'lista', icone: 'trophy', titulo: 'Exemplos de conquistas', itens: ['Alcançar o level 1.000', 'Vencer 10 Blood Castles', 'Derrotar 100 jogadores em PvP', 'Chegar ao level 10.000'] }
     ]
   }
@@ -120,5 +120,5 @@ MUZANO_DATA.noticias = [
 MUZANO_DATA.noticiasHome = [
   { titulo: 'Evento de Bônus +400% de Experiência', data: '2026-12-01T10:00', thumb: 'img/noticias/thumb-bonus-exp.png', link: 'noticias.html' },
   { titulo: 'Invasão do Kundun Confira os horários!', data: '2026-11-30T10:00', thumb: 'img/noticias/thumb-kundun.png', link: 'eventos.html' },
-  { titulo: 'Novos Pacotes de WCoin no Shop!', data: '2026-11-28T10:00', thumb: 'img/noticias/thumb-recompensas.png', link: 'noticia.html?id=novos-pacotes-wcoin' }
+  { titulo: 'Shop agora com saldo em reais (1 para 1)!', data: '2026-11-28T10:00', thumb: 'img/noticias/thumb-recompensas.png', link: 'noticia.html?id=saldo-em-reais-no-shop' }
 ];

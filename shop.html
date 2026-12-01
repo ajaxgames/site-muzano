@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Loja do Muzano 97D: plano VIP e pacotes de WCoin com entrega automática.">
+  <meta name="description" content="Loja do Muzano 97D: plano VIP e saldo em reais (1 para 1) com entrega automática.">
   <meta name="theme-color" content="#070304">
   <title>Shop — Muzano 97D</title>
   <link rel="icon" href="favicon.ico" sizes="any">
@@ -65,18 +65,20 @@
             </div>
 
             <div class="loja-sec">
-              <h3 class="sec-title"><i data-icon="coins"></i>Pacotes de WCoin</h3>
+              <h3 class="sec-title"><i data-icon="coins"></i>Adicionar Saldo</h3>
+              <p class="custom-desc">O saldo é em reais e sempre 1 para 1: cada R$ 1,00 pago vira R$ 1,00 de saldo.</p>
               <div class="pacotes" id="pacotes"></div>
             </div>
 
             <div class="loja-sec">
-              <h3 class="sec-title"><i data-icon="sliders"></i>Quantidade Personalizada</h3>
-              <p class="custom-desc">Escolha a quantidade de WCoin que deseja comprar.</p>
+              <h3 class="sec-title"><i data-icon="sliders"></i>Valor Personalizado</h3>
+              <p class="custom-desc">Digite quanto quer adicionar de saldo, em reais (de R$ 1,00 a R$ 1.000,00).</p>
               <form class="custom-row" id="form-custom" novalidate>
                 <label class="input">
                   <img src="img/shop/moedas.png" alt="" width="48" height="38">
-                  <span class="sr-only">Quantidade de WCoin</span>
-                  <input type="text" inputmode="numeric" id="custom-qtd" placeholder="Digite a quantidade" autocomplete="off">
+                  <span class="input-prefixo" aria-hidden="true">R$</span>
+                  <span class="sr-only">Valor em reais</span>
+                  <input type="text" inputmode="decimal" id="custom-qtd" placeholder="0,00" autocomplete="off">
                 </label>
                 <div class="custom-total" aria-live="polite">Total: <b id="custom-total">R$ 0,00</b></div>
                 <button class="btn-orn" type="submit"><i data-icon="cart"></i>Comprar</button>
@@ -91,7 +93,7 @@
               </div>
               <div class="frame garantia">
                 <img src="img/shop/icone-raio.png" alt="" width="68" height="68">
-                <div><strong>Entrega Automática</strong><p>Seu WCoin é liberado na hora, direto na sua conta.</p></div>
+                <div><strong>Entrega Automática</strong><p>Seu saldo é liberado na hora, direto na sua conta.</p></div>
               </div>
             </div>
           </div>
@@ -112,7 +114,7 @@
           <div class="loja-painel" data-painel="pagamento" hidden>
             <h3 class="sec-title"><i data-icon="card"></i>Formas de Pagamento</h3>
             <div class="pag-lista" id="pag-lista"></div>
-            <p style="margin-top:20px;color:var(--muted)">Após a confirmação do pagamento, o VIP ou os WCoin são creditados automaticamente na conta logada. Em caso de dúvida, fale com o Suporte.</p>
+            <p style="margin-top:20px;color:var(--muted)">Após a confirmação do pagamento, o VIP ou o saldo são creditados automaticamente na conta logada. Em caso de dúvida, fale com o Suporte.</p>
           </div>
 
           <!-- Personagens -->
