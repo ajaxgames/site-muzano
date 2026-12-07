@@ -7,20 +7,22 @@ window.MUZANO_DATA = window.MUZANO_DATA || {};
 
 MUZANO_DATA.servidor = {
   nome: 'Muzano',
-  versao: '97D',
   experiencia: '400x',
   drop: '40%',
-  levelMaximo: 10000,
+  levelMaximo: 100000,
   reset: false,                 // servidor sem reset
-  totalGuilds: 153,
-  totalContas: 8742,
   fuso: 'America/Sao_Paulo',    // horários dos eventos são em Brasília
+
+  // Inauguração (contagem regressiva na página inicial).
+  // Vazio = mostra "data anunciada em breve". Para ligar, ponha a data e a hora de Brasília, por exemplo:
+  //   inauguracao: '',
+  inauguracao: '',
 
   discord: {
     nome: 'Comunidade Muzano',
     convite: 'https://discord.gg/muzano',
-    membros: 3420,
-    online: 812
+    membros: 0,                 // 0 = nao mostra o numero
+    online: 0
   },
 
   redes: [

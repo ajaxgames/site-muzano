@@ -115,14 +115,11 @@
   /* ---------------- Menu ---------------- */
   const NAV_ESQ = [
     { id: 'inicio', label: 'Início', href: 'index.html', icon: 'home' },
-    { id: 'ranking', label: 'Ranking', href: 'ranking.html', icon: 'trophy' },
-    { id: 'shop', label: 'Shop', href: 'shop.html', icon: 'cart' },
     { id: 'noticias', label: 'Notícias', href: 'noticias.html', icon: 'news' }
   ];
   const NAV_DIR = [
-    { id: 'eventos', label: 'Eventos', href: 'eventos.html', icon: 'calendar' },
     { id: 'download', label: 'Download', href: 'download.html', icon: 'download' },
-    { id: 'conta', label: 'Minha Conta', href: 'conta.html', icon: 'user', destaque: true }
+    { id: 'conta', label: 'Criar Conta', href: 'conta.html', icon: 'userplus', destaque: true }
   ];
 
   function navLinks(lista, atual) {
@@ -145,7 +142,7 @@
             '<div class="nav-gap" aria-hidden="true"></div>' +
             '<div class="nav-group nav-group--right">' + navLinks(NAV_DIR, atual) + '</div>' +
           '</nav>' +
-          '<a class="nav-conta-mobile" href="conta.html" aria-label="Minha Conta">' + icon('user') + '</a>' +
+          '<a class="nav-conta-mobile" href="conta.html" aria-label="Criar Conta">' + icon('userplus') + '</a>' +
         '</div>' +
         '<a class="brand" href="index.html" aria-label="Muzano — página inicial"><img src="img/logo-menu.png" alt="Muzano" width="720" height="505"></a>' +
       '</header>' +
@@ -183,7 +180,7 @@
         '<div class="container footer-grid">' +
           '<div class="footer-brand">' +
             '<a href="index.html" class="footer-logo"><img src="img/logo-menu.png" alt="Muzano" width="720" height="505" loading="lazy"></a>' +
-            '<p>Servidor clássico de MU Online versão ' + esc(s.versao || '97D') + '. Experiência ' + esc(s.experiencia || '400x') + ', drop ' + esc(s.drop || '40%') + ' e level máximo ' + fmt(s.levelMaximo || 10000) + ', sem reset.</p>' +
+            '<p>Servidor clássico de MU Online. Experiência ' + esc(s.experiencia || '400x') + ', drop ' + esc(s.drop || '40%') + ' e level máximo ' + fmt(s.levelMaximo || 100000) + ', sem reset.</p>' +
             '<div class="socials">' + redes + '</div>' +
           '</div>' +
           '<div class="footer-col">' +
@@ -192,10 +189,9 @@
           '<div class="footer-col">' +
             '<h4>Servidor</h4>' +
             '<ul class="footer-info">' +
-              '<li><span>Versão</span><b>' + esc(s.versao || '97D') + '</b></li>' +
               '<li><span>Experiência</span><b>' + esc(s.experiencia || '400x') + '</b></li>' +
               '<li><span>Drop</span><b>' + esc(s.drop || '40%') + '</b></li>' +
-              '<li><span>Level máximo</span><b>' + fmt(s.levelMaximo || 10000) + '</b></li>' +
+              '<li><span>Level máximo</span><b>' + fmt(s.levelMaximo || 100000) + '</b></li>' +
               '<li><span>Reset</span><b>Sem reset</b></li>' +
             '</ul>' +
           '</div>' +
@@ -204,11 +200,11 @@
               '<span class="discord-ico">' + icon('discord') + '</span>' +
               '<div><strong>' + esc(d.nome) + '</strong><small>Servidor oficial no Discord</small></div>' +
             '</div>' +
-            '<div class="discord-stats">' +
-              '<span><i class="dot dot--on"></i>' + fmt(d.online) + ' online</span>' +
-              '<span><i class="dot"></i>' + fmt(d.membros) + ' membros</span>' +
-            '</div>' +
-            '<p>Tire dúvidas, encontre party e fique por dentro dos eventos.</p>' +
+            (d.online || d.membros ? '<div class="discord-stats">' +
+              (d.online ? '<span><i class="dot dot--on"></i>' + fmt(d.online) + ' online</span>' : '') +
+              (d.membros ? '<span><i class="dot"></i>' + fmt(d.membros) + ' membros</span>' : '') +
+            '</div>' : '') +
+            '<p>Tire dúvidas, encontre party e fique por dentro das novidades.</p>' +
             '<a class="btn btn--discord" href="' + esc(d.convite) + '" target="_blank" rel="noopener">' + icon('discord') + 'Entrar no Discord</a>' +
           '</div>' +
         '</div>' +

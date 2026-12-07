@@ -8,7 +8,36 @@
     document.getElementById('stat-reset').textContent = s.reset ? 'Com reset' : 'Sem reset';
     document.getElementById('stat-exp').textContent = s.experiencia;
     document.getElementById('stat-drop').textContent = s.drop;
-    document.getElementById('stat-versao').textContent = s.versao;
+  });
+
+  // Contagem regressiva da inauguração (data em data/servidor.js -> inauguracao)
+  API.get('servidor').then(s => {
+    const alvo = s.inauguracao ? new Date(s.inauguracao).getTime() : NaN;
+    const box = document.getElementById('contagem');
+    if (!box) return;
+    const el = id => document.getElementById(id);
+    const dois = n => String(n).padStart(2, '0');
+    if (isNaN(alvo)) { box.classList.add('inaug--breve'); return; }
+    const d = new Date(alvo);
+    const partes = new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo', day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit', weekday: 'long' }).formatToParts(d)
+      .reduce((o, p) => (o[p.type] = p.value, o), {});
+    el('cd-data').textContent = 'Abertura ' + partes.weekday + ', ' + partes.day + '/' + partes.month + '/' + partes.year + ' às ' + partes.hour + 'h' + (partes.minute !== '00' ? partes.minute : '') + ' (horário de Brasília)';
+    const tique = () => {
+      let r = Math.floor((alvo - Date.now()) / 1000);
+      if (r <= 0) {
+        box.classList.add('inaug--aberto');
+        ['cd-d', 'cd-h', 'cd-m', 'cd-s'].forEach(i => el(i).textContent = '00');
+        el('cd-data').textContent = 'O servidor está ONLINE! Baixe o jogo e venha jogar.';
+        clearInterval(timer);
+        return;
+      }
+      el('cd-d').textContent = dois(Math.floor(r / 86400)); r %= 86400;
+      el('cd-h').textContent = dois(Math.floor(r / 3600)); r %= 3600;
+      el('cd-m').textContent = dois(Math.floor(r / 60));
+      el('cd-s').textContent = dois(r % 60);
+    };
+    const timer = setInterval(tique, 1000);
+    tique();
   });
 
   // Carrossel de destaques + notícias curtas
@@ -48,19 +77,6 @@
     document.getElementById('news-mini').innerHTML = curtas.map(n =>
       '<a href="' + esc(n.link) + '"><img src="' + esc(n.thumb) + '" alt="" loading="lazy">' +
       '<span><strong>' + esc(n.titulo) + '</strong><small>' + dataCurta(n.data) + '</small></span></a>'
-    ).join('');
-  });
-
-  // Top 5 do ranking
-  API.get('ranking').then(lista => {
-    const top = lista.slice().sort((a, b) => b.level - a.level).slice(0, 5);
-    document.getElementById('rank-mini').innerHTML = top.map((j, i) =>
-      '<tr>' +
-        '<td>' + (i < 3 ? '<img class="medalha" src="img/ranking/medalha-' + (i + 1) + '.png" alt="' + (i + 1) + 'º">' : (i + 1)) + '</td>' +
-        '<td><span class="jog"><img src="' + esc(j.avatar) + '" alt="" loading="lazy">' + esc(j.nome) + '</span></td>' +
-        '<td class="cls">' + esc(j.classe) + '</td>' +
-        '<td>' + fmt(j.level) + '</td>' +
-      '</tr>'
     ).join('');
   });
 })();

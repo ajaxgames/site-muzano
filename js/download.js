@@ -10,7 +10,7 @@
       '<div>' +
         '<h3>' + icon('monitor') + esc(c.nome) + '</h3>' +
         '<ul class="dl-specs">' +
-          '<li>' + icon('monitor') + 'Versão: ' + esc(c.versao) + '</li>' +
+          (c.versao ? '<li>' + icon('monitor') + 'Versão: ' + esc(c.versao) + '</li>' : '') +
           '<li>' + icon('database') + 'Tamanho: ' + esc(c.tamanho) + '</li>' +
           '<li>' + icon('calendar') + 'Atualizado em: ' + esc(c.atualizado) + '</li>' +
         '</ul>' +

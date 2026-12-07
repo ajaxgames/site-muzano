@@ -36,10 +36,7 @@
 
   // Envio de formulários (cadastro, login, pedido). Sem API_BASE, simula sucesso.
   async function post(rota, corpo) {
-    if (!API_BASE) {
-      await new Promise(r => setTimeout(r, 700));
-      return { ok: true, demo: true };
-    }
+    if (!API_BASE) throw new Error('Servidor ainda não está online.');
     const resp = await fetch(API_BASE + rota, {
       method: 'POST',
       credentials: 'include',
@@ -51,5 +48,5 @@
     return json;
   }
 
-  window.API = { get, post };
+  window.API = { get, post, online: !!API_BASE };
 })();

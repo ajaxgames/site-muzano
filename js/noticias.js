@@ -114,7 +114,7 @@
     if (!n) { art.innerHTML = '<p class="vazio">Notícia não encontrada.</p>'; return; }
     tipoAtual = n.tipo;
     document.querySelectorAll('.nt-tab').forEach(b => { const on = b.dataset.tipo === n.tipo; b.classList.toggle('is-active', on); b.setAttribute('aria-selected', on ? 'true' : 'false'); });
-    document.title = n.titulo + ' — Muzano 97D';
+    document.title = n.titulo + ' — Muzano';
 
     const i = n.titulo.indexOf(':');
     const titulo = i > -1

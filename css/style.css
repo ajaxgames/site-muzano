@@ -1,5 +1,5 @@
 /* ==========================================================
-   MUZANO 97D — Estilo geral
+   MUZANO — Estilo geral
    ========================================================== */
 :root {
   --bg: #070304;
@@ -139,6 +139,7 @@ button { cursor: pointer; }
 .nav-group--left { justify-content: space-evenly; }
 .nav-group--right { justify-content: space-evenly; }
 .nav-gap { width: 250px; flex: none; }
+.nav-group .nav-link { min-width: 150px; justify-content: center; }
 .nav-link {
   display: inline-flex; align-items: center; gap: 8px;
   height: 40px; padding: 0 14px;
@@ -552,7 +553,7 @@ button { cursor: pointer; }
 
 .stats-strip {
   position: relative; z-index: 2;
-  display: grid; grid-template-columns: repeat(4, 1fr);
+  display: grid; grid-template-columns: repeat(3, 1fr);
   max-width: 1300px; margin: 0 auto;
   background: linear-gradient(180deg, rgba(40, 8, 10, .88), rgba(10, 3, 4, .92));
   border-top: 1px solid rgba(255, 70, 60, .6); border-bottom: 1px solid rgba(255, 70, 60, .6);
@@ -575,7 +576,10 @@ button { cursor: pointer; }
   color: var(--gold);
 }
 
-.home-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 30px; margin-top: 30px; align-items: start; }
+.home-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 30px; margin-top: 30px; align-items: stretch; }
+.home-grid > .frame { display: flex; flex-direction: column; }
+.home-grid > .frame .news-home, .home-grid > .frame .passos { flex: 1; }
+.home-grid .passos { align-content: center; }
 .home-grid .frame-head h2 { font-family: var(--f-ui); font-size: 22px; }
 
 .news-home { display: grid; grid-template-columns: 1.55fr 1fr; gap: 18px; padding: 18px; }
@@ -632,6 +636,7 @@ button { cursor: pointer; }
 }
 @media (max-width: 860px) {
   .stats-strip { grid-template-columns: repeat(2, 1fr); }
+  .stats-strip .stat--level { grid-column: 1 / -1; }
   .stat:nth-child(3)::before { display: none; }
   .stat { justify-content: flex-start; padding-left: 22px; }
   .news-home { grid-template-columns: 1fr; }
@@ -1136,6 +1141,9 @@ button { cursor: pointer; }
 .login-tab .ico { width: 24px; height: 24px; }
 .login-tab.is-active { background: linear-gradient(180deg, #e3171c, #8f070b); border-color: #ff6a5f; box-shadow: 0 0 14px rgba(255, 30, 30, .55); }
 .login-form[hidden] { display: none; }
+.login-titulo { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0 0 22px; height: 50px; font: 700 20px/1 var(--f-title); text-transform: uppercase; color: #fff; background: linear-gradient(180deg, #e3171c, #8f070b); border: 1px solid #ff6a5f; border-radius: 4px; box-shadow: 0 0 14px rgba(255, 30, 30, .55); }
+.login-titulo .ico { width: 24px; height: 24px; }
+.login-rodape { margin-top: 14px; }
 .login-linha { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 4px 0 18px; flex-wrap: wrap; }
 .login-form .btn-orn { width: 100%; max-width: 440px; margin: 0 auto; display: flex; font-size: 30px; }
 .login-form .btn-orn.longo { font-size: 22px; }
@@ -1189,7 +1197,7 @@ button { cursor: pointer; }
 .container--wide { max-width: 1500px; }
 .input input { width: 100%; }
 .input .olho { flex: none; justify-content: center; width: 48px; padding: 0; }
-.dl-grid-1 .frame-head h2, .dl-grid-2 .frame-head h2 { font-size: 19px; }
+.dl-grid-1 .frame-head h2, .dl-grid-2 .frame-head h2 { font-size: 19px; white-space: nowrap; }
 .dl-cliente .btn-orn { font-size: 19px; gap: 8px; padding: 0 52px 2px; }
 .dl-cliente .btn-orn .ico { width: 22px; height: 22px; }
 .login-hero::before {
@@ -1207,7 +1215,7 @@ button { cursor: pointer; }
 }
 
 /* ---------- Início: banner com tamanhos fixos (não crescem ao diminuir o zoom) ---------- */
-body[data-page="inicio"] .brand { display: none; }
+
 .home-cta { flex-wrap: nowrap; gap: 16px; }
 .home-cta .btn-orn { width: 320px; max-width: calc(50% - 8px); font-size: 21px; }
 .home-cta .btn-orn .ico { width: 20px; height: 20px; }
@@ -1244,4 +1252,29 @@ body[data-page="inicio"] .brand { display: none; }
   .home-cta { gap: 8px; }
   .home-cta .btn-orn { max-width: calc(50% - 4px); font-size: 13px; padding: 0 24px 1px; }
   .home-cta .btn-orn .ico { display: none; }
+}
+
+/* ---------- Contagem regressiva da inauguração ---------- */
+.inaug { margin: 10px auto 4px; max-width: 560px; }
+.inaug-titulo { display: flex; align-items: center; gap: 14px; justify-content: center; }
+.inaug-titulo h2 { font-family: var(--f-title); font-weight: 900; font-size: 22px; letter-spacing: .22em; text-transform: uppercase; color: var(--silver); text-shadow: 0 0 12px rgba(255, 30, 30, .55), 0 2px 4px #000; margin: 0; }
+.inaug-linha { flex: 1; max-width: 120px; height: 1px; background: linear-gradient(90deg, transparent, var(--red-line)); }
+.inaug-linha:last-child { background: linear-gradient(90deg, var(--red-line), transparent); }
+.inaug-caixas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 10px; }
+.inaug-cd { position: relative; padding: 10px 4px 8px; background: linear-gradient(180deg, rgba(40, 8, 9, .92), rgba(10, 3, 4, .95)); border: 1px solid var(--red-line); border-radius: var(--radius); box-shadow: var(--glow), inset 0 0 18px rgba(255, 20, 20, .18); }
+.inaug-cd::after { content: ''; position: absolute; left: 8px; right: 8px; bottom: -1px; height: 2px; background: linear-gradient(90deg, transparent, var(--red-hi), transparent); }
+.inaug-cd b { display: block; font-family: var(--f-title); font-weight: 900; font-size: 40px; line-height: 1; color: #fff; text-shadow: 0 0 10px rgba(255, 40, 30, .9), 0 0 2px var(--red); font-variant-numeric: tabular-nums; }
+.inaug-cd small { display: block; margin-top: 6px; font-family: var(--f-ui); font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+.inaug-data { margin: 10px 0 0; font-family: var(--f-ui); font-size: 15px; color: var(--text); text-shadow: 0 1px 3px #000; }
+.inaug--breve .inaug-cd b { color: var(--dim); text-shadow: none; }
+.inaug--breve .inaug-data { color: var(--red-hi); font-weight: 700; }
+.inaug--aberto .inaug-data { color: var(--green); font-weight: 700; }
+@media (max-width: 560px) {
+  .inaug { margin-top: 26px; }
+  .inaug-titulo h2 { font-size: 17px; }
+  .inaug-caixas { gap: 6px; }
+  .inaug-cd { padding: 8px 2px 6px; }
+  .inaug-cd b { font-size: 28px; }
+  .inaug-cd small { font-size: 10px; letter-spacing: .08em; }
+  .inaug-data { font-size: 13px; }
 }

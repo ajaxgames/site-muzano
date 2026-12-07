@@ -8,7 +8,6 @@ window.MUZANO_DATA = window.MUZANO_DATA || {};
 MUZANO_DATA.download = {
   cliente: {
     nome: 'Cliente Completo',
-    versao: '97D',
     tamanho: '1,2 GB',
     atualizado: '28/11/2026',
     imagem: 'img/caixa.png',
@@ -28,8 +27,8 @@ MUZANO_DATA.download = {
   passos: [
     { icone: 'download', titulo: 'Baixe o cliente',    texto: 'Clique em "Download Direto" ou em um dos espelhos.' },
     { icone: 'layers',   titulo: 'Extraia os arquivos', texto: 'Use o WinRAR ou 7-Zip para extrair a pasta do jogo.' },
-    { icone: 'monitor',  titulo: 'Abra o Launcher',    texto: 'Acesse a pasta extraída e execute o arquivo: Muzano.exe.' },
-    { icone: 'userplus', titulo: 'Crie sua conta',     texto: 'No launcher, clique em "Cadastrar" e crie sua conta para jogar.' }
+    { icone: 'monitor',  titulo: 'Abra o Launcher',    texto: 'Acesse a pasta extraída e execute o MuzanoLauncher.exe.' },
+    { icone: 'userplus', titulo: 'Crie sua conta',     texto: 'Crie sua conta grátis aqui no site, em "Criar Conta", e entre no jogo.' }
   ],
   requisitos: [
     { icone: 'windows', componente: 'Sistema',       minimo: 'Windows 7 (32/64 bits)',           recomendado: 'Windows 10 ou 11 (64 bits)' },

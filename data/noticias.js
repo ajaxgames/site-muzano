@@ -67,19 +67,6 @@ MUZANO_DATA.noticias = [
     ]
   },
   {
-    id: 'saldo-em-reais-no-shop',
-    titulo: 'Shop Agora com Saldo em Reais',
-    tipo: 'noticia', categoria: 'novidade',
-    data: '2026-11-15T15:00', autor: 'ADM Ajax',
-    thumb: 'img/noticias/thumb-itens-shop.png',
-    resumo: 'O saldo da loja agora é em reais, sempre 1 para 1: cada R$ 1,00 pago vira R$ 1,00 de saldo.',
-    conteudo: [
-      { tipo: 'paragrafo', texto: 'O Shop agora mostra o seu <strong>saldo em reais</strong>. A conversão é sempre <strong>1 para 1</strong>: cada R$ 1,00 pago vira R$ 1,00 de saldo, sem letras miúdas.' },
-      { tipo: 'lista', icone: 'coins', titulo: 'Pacotes disponíveis', itens: ['R$ 20,00 = R$ 20,00 de saldo', 'R$ 50,00 = R$ 50,00 de saldo', 'R$ 100,00 = R$ 100,00 de saldo', 'R$ 200,00 = R$ 200,00 de saldo', 'Valor personalizado: de R$ 1,00 a R$ 1.000,00'] },
-      { tipo: 'secao', icone: 'bolt', titulo: 'Entrega automática', texto: 'O saldo é creditado na conta logada assim que o pagamento é confirmado. O Shop vende saldo e o Plano VIP.' }
-    ]
-  },
-  {
     id: 'evento-caca-boss-global',
     titulo: 'Evento: Caça ao BOSS Global',
     tipo: 'noticia', categoria: 'evento',
@@ -111,7 +98,7 @@ MUZANO_DATA.noticias = [
     resumo: 'Complete desafios, ganhe títulos e receba itens exclusivos como recompensa.',
     conteudo: [
       { tipo: 'paragrafo', texto: 'Agora o MUZANO tem um sistema de conquistas! Complete desafios de level, PvP e eventos para receber títulos e itens exclusivos.' },
-      { tipo: 'lista', icone: 'trophy', titulo: 'Exemplos de conquistas', itens: ['Alcançar o level 1.000', 'Vencer 10 Blood Castles', 'Derrotar 100 jogadores em PvP', 'Chegar ao level 10.000'] }
+      { tipo: 'lista', icone: 'trophy', titulo: 'Exemplos de conquistas', itens: ['Alcançar o level 1.000', 'Vencer 10 Blood Castles', 'Derrotar 100 jogadores em PvP', 'Chegar ao level 100.000'] }
     ]
   }
 ];
@@ -119,6 +106,5 @@ MUZANO_DATA.noticias = [
 /* Notícias curtas que aparecem na home ao lado do destaque */
 MUZANO_DATA.noticiasHome = [
   { titulo: 'Evento de Bônus +400% de Experiência', data: '2026-12-01T10:00', thumb: 'img/noticias/thumb-bonus-exp.png', link: 'noticias.html' },
-  { titulo: 'Invasão do Kundun Confira os horários!', data: '2026-11-30T10:00', thumb: 'img/noticias/thumb-kundun.png', link: 'eventos.html' },
-  { titulo: 'Shop agora com saldo em reais (1 para 1)!', data: '2026-11-28T10:00', thumb: 'img/noticias/thumb-recompensas.png', link: 'noticia.html?id=saldo-em-reais-no-shop' }
+  { titulo: 'Invasão do Kundun Confira os horários!', data: '2026-11-30T10:00', thumb: 'img/noticias/thumb-kundun.png', link: 'noticias.html' }
 ];
