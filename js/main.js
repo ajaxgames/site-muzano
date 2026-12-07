@@ -266,4 +266,15 @@
   renderHeader();
   renderFooter();
   hydrateIcons();
+  // So mostra a pagina quando o fundo ja carregou (evita a piscada ao trocar de pagina).
+  (function mostrar() {
+    const html = document.documentElement;
+    let feito = false;
+    const pronto = () => { if (feito) return; feito = true; requestAnimationFrame(() => html.classList.remove('carregando')); };
+    const img = new Image();
+    img.onload = img.onerror = pronto;
+    img.src = 'img/bg.jpg';
+    if (img.complete) pronto();
+    setTimeout(pronto, 1200);
+  })();
 })();
