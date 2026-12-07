@@ -15,8 +15,8 @@ MUZANO_DATA.servidor = {
 
   // Inauguração (contagem regressiva na página inicial).
   // Vazio = mostra "data anunciada em breve". Para ligar, ponha a data e a hora de Brasília, por exemplo:
-  //   inauguracao: '',
-  inauguracao: '',
+  //   inauguracao: '2027-03-26T19:00:00-03:00',
+  inauguracao: '2027-03-26T19:00:00-03:00',
 
   discord: {
     nome: 'Comunidade Muzano',
