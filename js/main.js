@@ -266,6 +266,16 @@
   renderHeader();
   renderFooter();
   hydrateIcons();
+  // Na pagina inicial, o logo e o "Inicio" nao recarregam a pagina: so sobem para o topo.
+  if (document.body.dataset.page === 'inicio') {
+    document.addEventListener('click', e => {
+      const a = e.target.closest('a[href="index.html"]');
+      if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (document.body.classList.contains('menu-aberto')) document.querySelector('.nav-toggle').click();
+    });
+  }
   // So mostra a pagina quando o fundo ja carregou (evita a piscada ao trocar de pagina).
   (function mostrar() {
     const html = document.documentElement;
