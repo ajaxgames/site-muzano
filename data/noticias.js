@@ -54,41 +54,137 @@ MUZANO_DATA.noticias = [
     ]
   },
   {
-    id: 'novo-evento-invasao-dourada',
-    titulo: 'Novo Evento: Invasão Dourada',
-    tipo: 'noticia', categoria: 'evento',
-    data: '2026-11-28T18:00', autor: 'ADM Ajax',
-    thumb: 'img/noticias/thumb-invasao.png',
-    destaque: 'img/noticias/destaque-invasao.png',
-    banner: 'img/noticias/banner-invasao.png',
-    resumo: 'Participe e garanta recompensas exclusivas! Monstros dourados invadem Lorencia, Dungeon, Devias e Atlans.',
+    id: 'sistema-missoes',
+    titulo: 'Sistema de Missões',
+    tipo: 'noticia', categoria: 'novidade',
+    data: '2026-12-15T15:25', autor: 'ADM Ajax',
+    thumb: 'img/noticias/thumb-missoes.png',
+    destaque: 'img/noticias/destaque-missoes.png',
+    banner: 'img/noticias/banner-missoes.png',
+    resumo: 'Dentro do jogo você tem Jornada, Diárias, Semanais, Lendárias e Recompensa por Level, com prêmios em ZP, níveis e joias até o level 100.000.',
     conteudo: [
-      { tipo: 'paragrafo', texto: 'O MUZANO traz para todos os jogadores o aguardado evento <strong>Invasão Dourada</strong>! Prepare-se para enfrentar poderosas criaturas douradas, conquistar recompensas incríveis e garantir itens exclusivos por tempo limitado!' },
-      { tipo: 'secao', icone: 'swords', titulo: 'Como funciona?', imagem: 'img/noticias/print-boss.png', legenda: 'Invasão Dourada (Boss)',
-        texto: 'Durante o período do evento, monstros especiais da Invasão Dourada irão surgir em mapas cercados por grande perigo e muitas recompensas. Derrote-os, colete os itens especiais e troque por prêmios exclusivos no NPC do evento.' },
-      { tipo: 'periodo', inicio: '28/11/2026 às 20:00', termino: '05/12/2026 às 23:59', mapas: 'Lorencia, Dungeon, Devias e Atlans' },
-      { tipo: 'recompensas', texto: 'Durante o evento você poderá conquistar diversos itens valiosos, como:',
-        itens: [
-          { nome: 'Box Invasão Dourada', imagem: 'img/noticias/recompensa-box.png' },
-          { nome: 'Set Dourado (Exclusivo)', imagem: 'img/noticias/recompensa-set-dourado.png' },
-          { nome: 'Armas Douradas (+15)', imagem: 'img/noticias/recompensa-armas.png' },
-          { nome: 'Zen (Bônus)', imagem: 'img/noticias/recompensa-zen.png' },
-          { nome: 'Jóias Especiais', imagem: 'img/noticias/recompensa-joias.png' },
-          { nome: 'Itens de Evolução', imagem: 'img/noticias/recompensa-evolucao.png' }
-        ] }
+      { tipo: 'paragrafo', texto: 'O MUZANO tem um <strong>sistema de missões dentro do jogo</strong>. Aperte a tecla <strong>L</strong> (ou digite <strong>/missoes</strong>, ou abra pelo Menu do inventário) e escolha o que fazer. Cada missão mostra as tarefas, o seu progresso e o prêmio, e os avisos de progresso aparecem no alto da tela mesmo com a janela fechada.' },
+      { tipo: 'secao', icone: 'list', titulo: 'Jornada', imagem: 'img/noticias/print-missoes.png', legenda: 'Janela de Missões (imagem do jogo)',
+        texto: 'São <strong>20 capítulos em sequência</strong>, do level 100 até o level 100.000, passando por Lorencia, Devias, Dungeon, Lost Tower, Atlans, Tarkan, Icarus, Aida, Kanturu, Raklion, Kalima e o próprio Kundun. Cada capítulo pede um level e algumas tarefas (matar monstros em certos mapas, ficar online ou entregar joias) e paga em ZP, joias e, a partir do level 5.000, níveis extras.' },
+      { tipo: 'lista', icone: 'calendar', titulo: 'Diárias e Semanais', itens: [
+        'As diárias renovam todo dia à meia-noite e já começam ativas.',
+        'Terminando TODAS as diárias do dia você ganha o bônus da Sequência: cada dia seguido aumenta o prêmio em 10% (até +100%), e a cada 7 dias seguidos vem um bônus extra de ZP.',
+        'As semanais renovam toda segunda-feira e já começam ativas.'
+      ] },
+      { tipo: 'lista', icone: 'trophy', titulo: 'Lendárias', itens: [
+        'São poucas vagas para o servidor inteiro: quem entregar primeiro leva.',
+        'Quando alguém conquista uma lendária, o servidor anuncia para todos.'
+      ] },
+      { tipo: 'secao', icone: 'gift', titulo: 'Recompensa por Level', texto: 'A cada <strong>5.000 levels</strong> (do 5.000 ao 100.000) você recebe um prêmio de ZP e joias. Cada prêmio é entregue uma vez por personagem.' }
     ]
   },
   {
-    id: 'promocoes-especiais-no-jogo',
-    titulo: 'Promoções Especiais Dentro do Jogo',
-    tipo: 'noticia', categoria: 'promocao',
-    data: '2026-11-25T12:00', autor: 'ADM Ajax',
-    thumb: 'img/noticias/thumb-promocao.png',
-    resumo: 'Descontos em Zen nos NPCs, Chaos Machine mais generosa e eventos com prêmios dobrados durante esta semana.',
+    id: 'marketplace',
+    titulo: 'Marketplace: Mercado dos Jogadores',
+    tipo: 'noticia', categoria: 'novidade',
+    data: '2026-12-15T15:20', autor: 'ADM Ajax',
+    thumb: 'img/noticias/thumb-marketplace.png',
+    destaque: 'img/noticias/destaque-marketplace.png',
+    banner: 'img/noticias/banner-marketplace.png',
+    resumo: 'Venda os seus itens e compre itens de outros jogadores dentro do jogo, usando ZP.',
     conteudo: [
-      { tipo: 'paragrafo', texto: 'Durante esta semana o MUZANO está com <strong>promoções especiais dentro do jogo</strong>. Não é preciso comprar nada: basta entrar e aproveitar.' },
-      { tipo: 'lista', icone: 'gift', titulo: 'O que está em promoção', itens: ['Poções e munição com 30% de desconto em Zen nos NPCs.', 'Chaos Machine com +10% de chance de sucesso nas combinações de asas.', 'Blood Castle e Devil Square com prêmios em dobro.', 'Golden Invasion com drop dobrado de Box of Kundun.'] },
-      { tipo: 'secao', icone: 'calendar', titulo: 'Validade', texto: 'As promoções valem de 25/11/2026 até 02/12/2026 às 23:59 (horário de Brasília).' }
+      { tipo: 'paragrafo', texto: 'O <strong>Marketplace</strong> é o mercado dentro do jogo onde os jogadores compram e vendem itens entre si. Abra com a tecla <strong>K</strong>, com o comando <strong>/mercado</strong> ou pelo Menu do inventário.' },
+      { tipo: 'secao', icone: 'list', titulo: 'Como vender', imagem: 'img/noticias/print-mercado.png', legenda: 'Marketplace, aba Vender (imagem do jogo)',
+        texto: 'Na aba <strong>Vender</strong>, clique nos itens da sua mochila (pode anunciar um item ou um pacote de até 10 itens), digite o preço em ZP, escolha por quanto tempo o anúncio fica no mercado (12, 24 ou 48 horas) e clique em Anunciar. Se o tempo acabar sem venda, ou se você cancelar, o item volta para você.' },
+      { tipo: 'lista', icone: 'gift', titulo: 'Como comprar', itens: [
+        'Na aba Mercado você busca pelo nome, filtra por categoria (Armas, Sets, Asas, Joias, Pets e Anéis, Pacotes e Outros) e ordena por mais recentes, menor preço, maior preço ou terminando.',
+        'Clique em Visualizar para ver o item e depois em Comprar.',
+        'A aba Meus Itens mostra os seus anúncios ativos, os itens para retirar e as suas últimas vendas.'
+      ] },
+      { tipo: 'lista', icone: 'info', titulo: 'Regras', itens: [
+        'A moeda do Marketplace é o ZP. Ele fica na conta e vale para todos os seus personagens (digite /zp para ver o saldo).',
+        'Quem vende paga uma taxa de 5% quando o item é vendido. Quem compra paga o preço anunciado.',
+        'Anúncios ao mesmo tempo: Free 3, VIP Gold 6, VIP Platinum 10 e VIP Diamond 15.'
+      ] }
+    ]
+  },
+  {
+    id: 'shopping',
+    titulo: 'Shopping: Exclusivos e Promoções',
+    tipo: 'noticia', categoria: 'novidade',
+    data: '2026-12-15T15:15', autor: 'ADM Ajax',
+    thumb: 'img/noticias/thumb-shopping.png',
+    destaque: 'img/noticias/destaque-shopping.png',
+    banner: 'img/noticias/banner-shopping.png',
+    resumo: 'A loja oficial dentro do jogo: itens exclusivos com estoque limitado e kits completos +15 em promoção.',
+    conteudo: [
+      { tipo: 'paragrafo', texto: 'O <strong>Shopping</strong> é a loja oficial do MUZANO, dentro do jogo. As compras usam o saldo em R$ da sua conta (o mesmo do Depósito) e vão para o <strong>Guardião de Brindes</strong>, o NPC ao lado da roleta, onde você retira quando quiser.' },
+      { tipo: 'secao', icone: 'gift', titulo: 'Promoção', imagem: 'img/noticias/print-shopping.png', legenda: 'Shopping, aba Promoção (imagem do jogo)',
+        texto: 'Kits completos por um valor único: set inteiro +15 com todas as opções excelentes e uma asa +15, como Dragon Knight, Venom Mist, Sylphid Ray, Sunlight, Ashcrow, Great Dragon, Dark Soul, Red Spirit e Dark Master.' },
+      { tipo: 'lista', icone: 'trophy', titulo: 'Itens Exclusivos', itens: [
+        'Asas, capas, peças de set e pets separados por categoria.',
+        'Cada exclusivo tem estoque limitado e numerado (ex.: unidade 1 de 10). Quando acaba, fica esgotado.',
+        'O servidor anuncia para todos quando alguém compra um exclusivo.'
+      ] },
+      { tipo: 'secao', icone: 'info', titulo: 'Como abrir', texto: 'Pelo Menu do inventário ou com o comando <strong>/shopping</strong>. Abrir o Shopping de qualquer lugar do mapa é um benefício das contas <strong>VIP Platinum</strong> e <strong>VIP Diamond</strong>.' }
+    ]
+  },
+  {
+    id: 'roleta-da-sorte',
+    titulo: 'Roleta da Sorte',
+    tipo: 'noticia', categoria: 'novidade',
+    data: '2026-12-15T15:10', autor: 'ADM Ajax',
+    thumb: 'img/noticias/thumb-roleta.png',
+    destaque: 'img/noticias/destaque-roleta.png',
+    banner: 'img/noticias/banner-roleta.png',
+    resumo: 'Gire a roleta dentro do jogo e ganhe asas, armaduras, joias e montarias. A chance de cada prêmio fica à mostra.',
+    conteudo: [
+      { tipo: 'paragrafo', texto: 'A <strong>Roleta da Sorte</strong> fica dentro do jogo, no NPC da roleta em Lorencia, e também abre pelo Menu do inventário. Escolha um kit, veja os prêmios e gire!' },
+      { tipo: 'lista', icone: 'gift', titulo: 'Kits da roleta', itens: [
+        'Kit Asas: asas +11 a +15.',
+        'Kit Armaduras: armaduras +11 a +15, muitas com opções excelentes.',
+        'Kit Joias: joias e montarias.'
+      ] },
+      { tipo: 'lista', icone: 'info', titulo: 'Como funciona', itens: [
+        'A janela mostra todos os itens do kit e a chance de cada um, antes de você girar.',
+        'Cada giro usa o saldo em R$ da sua conta (o mesmo do Depósito e do Shopping).',
+        'Dá para escolher giros seguidos: a roleta gira de novo sozinha depois de cada animação.',
+        'O prêmio vai para o Guardião de Brindes, o NPC ao lado da roleta.'
+      ] }
+    ]
+  },
+  {
+    id: 'deposito',
+    titulo: 'Depósito: Saldo em R$ Dentro do Jogo',
+    tipo: 'noticia', categoria: 'novidade',
+    data: '2026-12-15T15:05', autor: 'ADM Ajax',
+    thumb: 'img/noticias/thumb-deposito.png',
+    destaque: 'img/noticias/destaque-deposito.png',
+    banner: 'img/noticias/banner-deposito.png',
+    resumo: 'Coloque saldo na sua conta direto pelo jogo: cada R$ 1,00 pago vira R$ 1,00 de saldo.',
+    conteudo: [
+      { tipo: 'paragrafo', texto: 'O <strong>Depósito</strong> fica dentro do jogo, no Menu do inventário. Com ele você coloca saldo na sua conta sem sair do MU: <strong>cada R$ 1,00 pago vira R$ 1,00 de saldo</strong>.' },
+      { tipo: 'lista', icone: 'list', titulo: 'Como depositar', itens: [
+        'Abra o Menu do inventário e clique em Depósito.',
+        'Escolha um valor pronto (R$ 20, R$ 50, R$ 100 ou R$ 200) ou digite outro valor de R$ 1 a R$ 1.000.',
+        'Gere o pedido e faça o pagamento. O pedido sem pagamento expira em 30 minutos.',
+        'Assim que o pagamento é confirmado, o saldo entra na conta sozinho. A janela mostra os seus últimos pedidos e a situação de cada um.'
+      ] },
+      { tipo: 'secao', icone: 'gift', titulo: 'Onde usar o saldo', texto: 'O saldo fica na conta e vale para todos os seus personagens. Ele é usado no <strong>Shopping</strong>, na <strong>Roleta da Sorte</strong> e no <strong>Skill Shop</strong>.' }
+    ]
+  },
+  {
+    id: 'ranking',
+    titulo: 'Ranking Dentro do Jogo',
+    tipo: 'noticia', categoria: 'novidade',
+    data: '2026-12-15T15:00', autor: 'ADM Ajax',
+    thumb: 'img/noticias/thumb-ranking.png',
+    destaque: 'img/noticias/destaque-ranking.png',
+    banner: 'img/noticias/banner-ranking.png',
+    resumo: 'Veja os melhores do servidor sem sair do jogo: Level, Kill e Morte e Mata-Mata.',
+    conteudo: [
+      { tipo: 'paragrafo', texto: 'O <strong>Ranking</strong> fica dentro do jogo, no Menu do inventário. Ele mostra os <strong>50 melhores</strong> de cada ranking e a sua posição fica marcada.' },
+      { tipo: 'lista', icone: 'trophy', titulo: 'Rankings', itens: [
+        'Level: os personagens de level mais alto do servidor.',
+        'Kill e Morte: kills, mortes e o saldo (kills menos mortes). Clique no título da coluna para mudar a ordem.',
+        'Mata-Mata: 1º, 2º e 3º lugares no evento e a pontuação (1º vale 3 pontos, 2º vale 2 e 3º vale 1).'
+      ] },
+      { tipo: 'secao', icone: 'info', titulo: 'Veja o equipamento de quem está no topo', imagem: 'img/noticias/print-menu.png', legenda: 'Menu do inventário (imagem do jogo)', texto: 'Clique em um personagem da lista para abrir a ficha dele, com a classe e os itens que ele está usando. Contas de GM e contas bloqueadas não entram no ranking.' }
     ]
   },
   {
@@ -105,18 +201,6 @@ MUZANO_DATA.noticias = [
     ]
   },
   {
-    id: 'evento-caca-boss-global',
-    titulo: 'Evento: Caça ao BOSS Global',
-    tipo: 'noticia', categoria: 'evento',
-    data: '2026-10-31T19:00', autor: 'GM Athena',
-    thumb: 'img/noticias/thumb-boss.png',
-    resumo: 'Chefes globais aparecem a cada 2 horas em todo o continente. Una sua guild!',
-    conteudo: [
-      { tipo: 'paragrafo', texto: 'A partir de hoje, a <strong>Caça ao Boss</strong> acontece a cada 2 horas. Os chefes surgem em mapas aleatórios e o servidor avisa o local no chat global.' },
-      { tipo: 'secao', icone: 'gift', titulo: 'Recompensas', texto: 'Itens exclusivos, Zen e chance de Box of Kundun +5 para quem der o último golpe.' }
-    ]
-  },
-  {
     id: 'patch-2-4-5',
     titulo: 'Patch 2.4.5 - Correções e Melhorias',
     tipo: 'patch', categoria: 'atualizacao',
@@ -127,18 +211,6 @@ MUZANO_DATA.noticias = [
       { tipo: 'lista', icone: 'gear', titulo: 'Melhorias', itens: ['Novo launcher com barra de progresso.', 'Redução de lag em Lorencia e Devias.', 'Correção de textos em português.'] }
     ]
   },
-  {
-    id: 'sistema-conquistas',
-    titulo: 'Sistema de Conquistas (Achievements)',
-    tipo: 'noticia', categoria: 'novidade',
-    data: '2026-10-10T16:00', autor: 'ADM Ajax',
-    thumb: 'img/noticias/thumb-conquistas.png',
-    resumo: 'Complete desafios, ganhe títulos e receba itens exclusivos como recompensa.',
-    conteudo: [
-      { tipo: 'paragrafo', texto: 'Agora o MUZANO tem um sistema de conquistas! Complete desafios de level, PvP e eventos para receber títulos e itens exclusivos.' },
-      { tipo: 'lista', icone: 'trophy', titulo: 'Exemplos de conquistas', itens: ['Alcançar o level 1.000', 'Vencer 10 Blood Castles', 'Derrotar 100 jogadores em PvP', 'Chegar ao level 100.000'] }
-    ]
-  }
 ];
 
 /* Notícias curtas que aparecem na home ao lado do destaque */
