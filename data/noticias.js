@@ -16,6 +16,44 @@ window.MUZANO_DATA = window.MUZANO_DATA || {};
 
 MUZANO_DATA.noticias = [
   {
+    id: 'evento-territorio-de-lorencia',
+    titulo: 'Novo Evento: Território de Lorencia',
+    tipo: 'noticia', categoria: 'evento',
+    data: '2026-12-15T15:30', autor: 'ADM Ajax',
+    thumb: 'img/noticias/thumb-territorio.png',
+    destaque: 'img/noticias/destaque-territorio.png',
+    banner: 'img/noticias/banner-territorio.png',
+    resumo: 'Guerra de guilds pelo domínio de Lorencia! Todo sábado e domingo às 17h, 19h e 21h um estandarte aparece no mapa: segure a área com a sua guild e conquiste o território.',
+    conteudo: [
+      { tipo: 'paragrafo', texto: 'Chegou um dos primeiros eventos do MUZANO: o <strong>Território de Lorencia</strong>, uma guerra de guilds pelo domínio da cidade! Em cada rodada um <strong>Estandarte de Domínio</strong> aparece em um ponto de Lorencia, cercado por um círculo de runas. A guild que segurar a área por 5 minutos conquista o território e coloca o seu emblema no estandarte.' },
+      { tipo: 'periodo', inicio: 'Todo sábado e domingo, às 17:00, 19:00 e 21:00 (horário de Brasília)', termino: 'Cada rodada dura no máximo 30 minutos ou até uma guild conquistar', mapas: 'Lorencia' },
+      { tipo: 'secao', icone: 'swords', titulo: 'Como funciona?', imagem: 'img/noticias/print-territorio.png', legenda: 'Território de Lorencia (imagem do jogo)',
+        texto: '5 minutos antes de cada rodada o servidor avisa no chat global. Na hora marcada o estandarte surge em um lugar sorteado de Lorencia (o local muda a cada rodada). Não precisa de comando nem de botão: basta entrar no círculo de runas com a sua guild e ficar lá dentro, vivo. A barra de <strong>Captura do Território</strong> vai enchendo e, quando chega a 100%, a sua guild vira dona de Lorencia.' },
+      { tipo: 'lista', icone: 'list', titulo: 'Quem pode participar', itens: [
+        'Estar em uma guild.',
+        'Ter level 1.000 ou mais.',
+        'A guild precisa ter pelo menos 5 membros online no servidor.',
+        'Pelo menos 3 membros da guild precisam estar vivos dentro do círculo para a captura andar.',
+        'Só os 10 primeiros membros de cada guild na área contam para a disputa.'
+      ] },
+      { tipo: 'lista', icone: 'swords', titulo: 'Regras da batalha', itens: [
+        'A guild precisa segurar a área por 5 minutos para conquistar.',
+        'Se duas guilds estiverem dentro do círculo ao mesmo tempo, a captura fica contestada e para até alguém sair ou morrer.',
+        'Se a sua guild sair da área, a captura começa a cair depois de alguns segundos.',
+        'Matar inimigos dentro da área do evento não deixa o personagem PK.',
+        'Quem não pode participar (sem guild ou abaixo do level 1.000) não ataca e não é atacado dentro da área.',
+        'Depois de uma conquista, o território fica protegido por 60 minutos.',
+        'Uma guild pode dominar no máximo 3 territórios ao mesmo tempo.'
+      ] },
+      { tipo: 'lista', icone: 'pin', titulo: 'Como achar o estandarte', itens: [
+        'Durante a rodada aparece na tela o painel de captura com a guild dona, a guild que está atacando e o tempo que falta.',
+        'Uma seta na tela aponta para o estandarte e mostra a distância.',
+        'Aperte a tecla N para abrir o Mapa Tático de Lorencia: ele mostra o estandarte e os membros da sua guild.'
+      ] },
+      { tipo: 'secao', icone: 'trophy', titulo: 'O que a guild vencedora ganha', texto: 'A guild que conquistar passa a ser a dona de Lorencia: o <strong>emblema da guild aparece no estandarte</strong> e o nome dela fica como dona do território até outra guild tomar. Na rodada seguinte, quem é dono defende: se ninguém conquistar, o servidor anuncia que a guild defendeu o território.' }
+    ]
+  },
+  {
     id: 'novo-evento-invasao-dourada',
     titulo: 'Novo Evento: Invasão Dourada',
     tipo: 'noticia', categoria: 'evento',
