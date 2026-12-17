@@ -16,6 +16,47 @@ window.MUZANO_DATA = window.MUZANO_DATA || {};
 
 MUZANO_DATA.noticias = [
   {
+    id: 'evento-territorio-de-arena',
+    titulo: 'Novo Evento: Território de Arena',
+    tipo: 'noticia', categoria: 'evento',
+    data: '2026-12-17T00:10', autor: 'ADM Ajax',
+    thumb: 'img/noticias/thumb-territorio.png',
+    destaque: 'img/noticias/destaque-territorio.png',
+    banner: 'img/noticias/banner-territorio.png',
+    resumo: 'A guerra de guilds chegou na Arena! Todo sábado e domingo às 22h o estandarte aparece sempre no mesmo lugar da Arena. A guild vencedora ganha 1.000 GP para cada membro.',
+    conteudo: [
+      { tipo: 'paragrafo', texto: 'Depois de Lorencia, agora é a vez da <strong>Arena</strong>! O Território de Arena funciona como o de Lorencia, com uma diferença: o <strong>Estandarte de Domínio aparece sempre no mesmo lugar</strong>, na parte de cima da Arena. Junte a sua guild, segure a área por 5 minutos e domine a Arena.' },
+      { tipo: 'periodo', inicio: 'Todo sábado e domingo, às 22:00 (horário de Brasília)', termino: 'Cada rodada dura no máximo 30 minutos ou até uma guild conquistar', mapas: 'Arena' },
+      { tipo: 'secao', icone: 'swords', titulo: 'Como funciona?',
+        texto: '5 minutos antes da rodada o servidor avisa no chat global. Na hora marcada o estandarte surge na Arena, cercado pelo círculo de runas. Entre no círculo com a sua guild e fique lá dentro, vivo: a barra de <strong>Captura do Território</strong> vai enchendo e, quando chega a 100%, a sua guild vira dona da Arena.' },
+      { tipo: 'lista', icone: 'list', titulo: 'Quem pode participar', itens: [
+        'Estar em uma guild.',
+        'Ter level 5.000 ou mais.',
+        'A guild precisa ter pelo menos 5 membros online no servidor.',
+        'Pelo menos 3 membros da guild precisam estar vivos dentro do círculo para a captura andar.',
+        'Só os 10 primeiros membros de cada guild na área contam para a disputa.'
+      ] },
+      { tipo: 'lista', icone: 'swords', titulo: 'Regras da batalha', itens: [
+        'A guild precisa segurar a área por 5 minutos para conquistar.',
+        'Se duas guilds estiverem dentro do círculo ao mesmo tempo, a captura fica contestada e para até alguém sair ou morrer.',
+        'Durante a rodada, quem morrer na Arena renasce na área do Arena 9, cada um num ponto diferente. Assim ninguém renasce em cima do estandarte.',
+        'Matar inimigos dentro da área do evento não deixa o personagem PK.',
+        'Quem não pode participar (sem guild ou abaixo do level 5.000) não ataca e não é atacado dentro da área.',
+        'Uma guild pode dominar no máximo 3 territórios ao mesmo tempo.'
+      ] },
+      { tipo: 'lista', icone: 'pin', titulo: 'Como chegar', itens: [
+        'Use /move arena e siga a seta na tela até o estandarte.',
+        'Aperte a tecla N para abrir o Mapa Tático da Arena: ele mostra o estandarte e os membros da sua guild.'
+      ] },
+      { tipo: 'secao', icone: 'trophy', titulo: 'O que a guild vencedora ganha', texto: 'Cada membro da guild vencedora com level 5.000 ou mais ganha <strong>1.000 GP</strong> (o prêmio vai uma vez por conta). A guild que fica com o território no fim da rodada é a vencedora: quem conquista e também quem defende. Depois do evento, a <strong>bandeira com o emblema da guild fica no lugar do estandarte</strong> até a próxima rodada.' },
+      { tipo: 'lista', icone: 'list', titulo: 'Onde usar o GP', itens: [
+        'O GP fica na sua conta e vale para todos os personagens.',
+        'Use na Roleta: aperte V, clique em Roleta e escolha a aba Roleta GP.',
+        'A outra aba, Roleta ZP, continua sendo paga em ZP.'
+      ] }
+    ]
+  },
+  {
     id: 'evento-territorio-de-lorencia',
     titulo: 'Novo Evento: Território de Lorencia',
     tipo: 'noticia', categoria: 'evento',
@@ -23,15 +64,15 @@ MUZANO_DATA.noticias = [
     thumb: 'img/noticias/thumb-territorio.png',
     destaque: 'img/noticias/destaque-territorio.png',
     banner: 'img/noticias/banner-territorio.png',
-    resumo: 'Guerra de guilds pelo domínio de Lorencia! Todo sábado e domingo às 17h, 19h e 21h um estandarte aparece no mapa: segure a área com a sua guild e conquiste o território.',
+    resumo: 'Guerra de guilds pelo domínio de Lorencia! Todo sábado e domingo às 17h e às 19h30 um estandarte aparece no mapa: segure a área com a sua guild, conquiste o território e ganhe 500 GP para cada membro.',
     conteudo: [
       { tipo: 'paragrafo', texto: 'Chegou um dos primeiros eventos do MUZANO: o <strong>Território de Lorencia</strong>, uma guerra de guilds pelo domínio da cidade! Em cada rodada um <strong>Estandarte de Domínio</strong> aparece em um ponto de Lorencia, cercado por um círculo de runas. A guild que segurar a área por 5 minutos conquista o território e coloca o seu emblema no estandarte.' },
-      { tipo: 'periodo', inicio: 'Todo sábado e domingo, às 17:00, 19:00 e 21:00 (horário de Brasília)', termino: 'Cada rodada dura no máximo 30 minutos ou até uma guild conquistar', mapas: 'Lorencia' },
+      { tipo: 'periodo', inicio: 'Todo sábado e domingo, às 17:00 e às 19:30 (horário de Brasília)', termino: 'Cada rodada dura no máximo 30 minutos ou até uma guild conquistar', mapas: 'Lorencia' },
       { tipo: 'secao', icone: 'swords', titulo: 'Como funciona?', imagem: 'img/noticias/print-territorio.png', legenda: 'Território de Lorencia (imagem do jogo)',
         texto: '5 minutos antes de cada rodada o servidor avisa no chat global. Na hora marcada o estandarte surge em um lugar sorteado de Lorencia (o local muda a cada rodada). Não precisa de comando nem de botão: basta entrar no círculo de runas com a sua guild e ficar lá dentro, vivo. A barra de <strong>Captura do Território</strong> vai enchendo e, quando chega a 100%, a sua guild vira dona de Lorencia.' },
       { tipo: 'lista', icone: 'list', titulo: 'Quem pode participar', itens: [
         'Estar em uma guild.',
-        'Ter level 1.000 ou mais.',
+        'Ter level 5.000 ou mais.',
         'A guild precisa ter pelo menos 5 membros online no servidor.',
         'Pelo menos 3 membros da guild precisam estar vivos dentro do círculo para a captura andar.',
         'Só os 10 primeiros membros de cada guild na área contam para a disputa.'
@@ -41,7 +82,7 @@ MUZANO_DATA.noticias = [
         'Se duas guilds estiverem dentro do círculo ao mesmo tempo, a captura fica contestada e para até alguém sair ou morrer.',
         'Se a sua guild sair da área, a captura começa a cair depois de alguns segundos.',
         'Matar inimigos dentro da área do evento não deixa o personagem PK.',
-        'Quem não pode participar (sem guild ou abaixo do level 1.000) não ataca e não é atacado dentro da área.',
+        'Quem não pode participar (sem guild ou abaixo do level 5.000) não ataca e não é atacado dentro da área.',
         'Depois de uma conquista, o território fica protegido por 60 minutos.',
         'Uma guild pode dominar no máximo 3 territórios ao mesmo tempo.'
       ] },
@@ -50,7 +91,12 @@ MUZANO_DATA.noticias = [
         'Uma seta na tela aponta para o estandarte e mostra a distância.',
         'Aperte a tecla N para abrir o Mapa Tático de Lorencia: ele mostra o estandarte e os membros da sua guild.'
       ] },
-      { tipo: 'secao', icone: 'trophy', titulo: 'O que a guild vencedora ganha', texto: 'A guild que conquistar passa a ser a dona de Lorencia: o <strong>emblema da guild aparece no estandarte</strong> e o nome dela fica como dona do território até outra guild tomar. Na rodada seguinte, quem é dono defende: se ninguém conquistar, o servidor anuncia que a guild defendeu o território.' }
+      { tipo: 'secao', icone: 'trophy', titulo: 'O que a guild vencedora ganha', texto: 'Cada membro da guild vencedora com level 5.000 ou mais ganha <strong>500 GP</strong> (o prêmio vai uma vez por conta). A guild que fica com o território no fim da rodada é a vencedora: quem conquista e também quem defende. Depois do evento, a <strong>bandeira com o emblema da guild fica no lugar do estandarte</strong>, mostrando para todo mundo quem domina Lorencia, até a próxima rodada começar.' },
+      { tipo: 'lista', icone: 'list', titulo: 'Onde usar o GP', itens: [
+        'O GP fica na sua conta e vale para todos os personagens.',
+        'Use na Roleta: aperte V, clique em Roleta e escolha a aba Roleta GP.',
+        'A outra aba, Roleta ZP, continua sendo paga em ZP.'
+      ] }
     ]
   },
   {
