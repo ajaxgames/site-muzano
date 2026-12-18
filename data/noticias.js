@@ -16,6 +16,40 @@ window.MUZANO_DATA = window.MUZANO_DATA || {};
 
 MUZANO_DATA.noticias = [
   {
+    id: 'sistema-caido-territorio',
+    titulo: 'Novo Sistema: Caído no Território',
+    tipo: 'noticia', categoria: 'atualizacao',
+    data: '2026-12-18T18:50', autor: 'ADM Ajax',
+    thumb: 'img/noticias/thumb-caido.png',
+    destaque: 'img/noticias/destaque-caido.png',
+    banner: 'img/noticias/banner-caido.png',
+    resumo: 'No Território de Lorencia e no Território de Arena, quem leva o golpe final não morre na hora: o personagem cai de joelhos e um aliado da guild tem 15 segundos para levantá-lo. Ninguém veio? Ele morre e volta para a cidade de Lorencia.',
+    conteudo: [
+      { tipo: 'paragrafo', texto: 'As guerras de território ficaram mais estratégicas! Agora, durante uma rodada, quem é derrotado por uma guild inimiga <strong>não morre na hora</strong>: o personagem <strong>cai de joelhos com a arma cravada no chão</strong> e fica esperando um companheiro de guild vir salvá-lo. Proteger os aliados caídos (ou acabar com os inimigos caídos) agora pode decidir quem domina o território.' },
+      { tipo: 'secao', icone: 'swords', titulo: 'Como funciona?', imagem: 'img/noticias/print-caido.png', legenda: 'Personagem caído no Território de Lorencia (imagem do jogo)',
+        texto: 'Quando o seu personagem leva o golpe final de um inimigo de outra guild <strong>dentro da área do território</strong>, ele cai de joelhos com 1 de vida. A partir daí começa a contagem de <strong>15 segundos</strong>: se um aliado chegar a tempo, você levanta e volta para a luta. Se ninguém vier, o personagem morre.' },
+      { tipo: 'lista', icone: 'list', titulo: 'Enquanto estiver caído', itens: [
+        'O personagem fica ajoelhado e atordoado: não anda, não ataca, não usa skills e não usa itens.',
+        'Nos primeiros 5 segundos depois de cair ele não leva dano. Isso dá tempo para o aliado chegar.',
+        'Depois desses 5 segundos, qualquer inimigo pode finalizar o caído com mais um golpe, e ele morre na hora.',
+        'Quem está caído não segura a área: ele não conta para a captura da guild.',
+        'O chat avisa quanto tempo falta para alguém te salvar (10, 5 e 3 segundos).'
+      ] },
+      { tipo: 'lista', icone: 'gift', titulo: 'Como salvar um aliado', itens: [
+        'Vá até o companheiro de guild caído e fique colado nele (até 2 passos de distância).',
+        'Fique parado ao lado dele por 3 segundos, vivo e de pé.',
+        'Pronto: ele levanta com 30% da vida e já pode voltar a lutar.',
+        'Atenção: cada personagem só pode ser salvo uma vez por vida. Se cair de novo depois de ser salvo, morre direto, sem nova chance.'
+      ] },
+      { tipo: 'secao', icone: 'pin', titulo: 'Ninguém veio te salvar?', texto: 'Se os 15 segundos acabarem e nenhum aliado te levantar, o personagem morre e <strong>renasce na cidade de Lorencia</strong>, tanto no Território de Lorencia quanto no Território de Arena. A chance de ser salvo volta quando você morre e também quando a rodada termina.' },
+      { tipo: 'lista', icone: 'info', titulo: 'Onde vale', itens: [
+        'Só dentro da área do território (o círculo de runas), durante uma rodada.',
+        'Só contra inimigos de outra guild. Fora da área ou fora das rodadas, a morte continua normal.',
+        'Vale para o Território de Lorencia (sábado e domingo às 17:00 e 19:30) e para o Território de Arena (sábado e domingo às 22:00).'
+      ] }
+    ]
+  },
+  {
     id: 'evento-territorio-de-arena',
     titulo: 'Novo Evento: Território de Arena',
     tipo: 'noticia', categoria: 'evento',
@@ -40,6 +74,7 @@ MUZANO_DATA.noticias = [
         'A guild precisa segurar a área por 5 minutos para conquistar.',
         'Se duas guilds estiverem dentro do círculo ao mesmo tempo, a captura fica contestada e para até alguém sair ou morrer.',
         'Durante a rodada, quem morrer na Arena renasce na área do Arena 9, cada um num ponto diferente. Assim ninguém renasce em cima do estandarte.',
+        'Novo: quem é derrotado por outra guild dentro da área cai de joelhos e pode ser salvo por um aliado em até 15 segundos. Se ninguém salvar, renasce na cidade de Lorencia. Veja a notícia Caído no Território.',
         'Matar inimigos dentro da área do evento não deixa o personagem PK.',
         'Quem não pode participar (sem guild ou abaixo do level 5.000) não ataca e não é atacado dentro da área.',
         'Uma guild pode dominar no máximo 3 territórios ao mesmo tempo.'
@@ -82,6 +117,7 @@ MUZANO_DATA.noticias = [
         'A guild precisa segurar a área por 5 minutos para conquistar.',
         'Se duas guilds estiverem dentro do círculo ao mesmo tempo, a captura fica contestada e para até alguém sair ou morrer.',
         'Se a sua guild sair da área, a captura começa a cair depois de alguns segundos.',
+        'Novo: quem é derrotado por outra guild dentro da área cai de joelhos e pode ser salvo por um aliado em até 15 segundos. Se ninguém salvar, renasce na cidade de Lorencia. Veja a notícia Caído no Território.',
         'Matar inimigos dentro da área do evento não deixa o personagem PK.',
         'Quem não pode participar (sem guild ou abaixo do level 5.000) não ataca e não é atacado dentro da área.',
         'Depois de uma conquista, o território fica protegido por 60 minutos.',
