@@ -16,6 +16,54 @@ window.MUZANO_DATA = window.MUZANO_DATA || {};
 
 MUZANO_DATA.noticias = [
   {
+    id: 'evento-labirinto-dos-condenados',
+    titulo: 'Novo Evento: Labirinto dos Condenados',
+    tipo: 'noticia', categoria: 'evento',
+    data: '2026-12-20T01:20', autor: 'ADM Ajax',
+    thumb: 'img/noticias/thumb-labirinto.png',
+    destaque: 'img/noticias/destaque-labirinto.png',
+    banner: 'img/noticias/banner-labirinto.png',
+    resumo: 'Uma cripta com 48 salas, monstros, baús, armadilhas e outros jogadores. Junte relíquias, roube as dos inimigos e saia vivo por um portal: cada relíquia vira 1 GP. Todos os dias às 15h e às 21h, level 5.000 e no mínimo 5 jogadores.',
+    conteudo: [
+      { tipo: 'paragrafo', texto: 'Chegou o <strong>Labirinto dos Condenados</strong>, um mapa novo e um evento de sobrevivência! Uma cripta subterrânea com <strong>48 salas</strong> ligadas por corredores, cheia de monstros, baús, armadilhas e outros jogadores. Entre, junte o máximo de <strong>Relíquias do Abismo</strong> que conseguir e saia vivo por um portal de extração. Quem morre perde as relíquias, nunca os itens.' },
+      { tipo: 'periodo', inicio: 'Todos os dias às 15:00 e às 21:00 (horário de Brasília). A inscrição fica aberta por 5 minutos', termino: 'Cada partida dura 20 minutos', mapas: 'Labirinto dos Condenados' },
+      { tipo: 'lista', icone: 'list', titulo: 'Quem pode participar', itens: [
+        'Ter level 5.000 ou mais.',
+        'O evento só começa com no mínimo 5 jogadores. Se não juntar 5, ele é cancelado e todo mundo volta para Lorencia.',
+        'Máximo de 50 jogadores por partida.',
+        'Não precisa de item nem de moeda para entrar.'
+      ] },
+      { tipo: 'secao', icone: 'pin', titulo: 'Como entrar', imagem: 'img/noticias/print-labirinto.png', legenda: 'Labirinto dos Condenados: 48 salas, o reliquário no centro e os portais nos cantos',
+        texto: '5 minutos antes o servidor avisa no chat global. Quando a inscrição abrir, digite <strong>/labirinto</strong>: você vai para o lobby, uma sala segura e isolada. Quando a inscrição fecha, cada jogador nasce em um dos <strong>8 setores de nascimento</strong>, espalhados pelo labirinto, com alguns segundos de proteção. Depois de 10 segundos a partida começa.' },
+      { tipo: 'lista', icone: 'swords', titulo: 'Como funciona a partida', itens: [
+        'Vale PvE e PvP: monstros e outros jogadores. Matar jogador dentro do labirinto não deixa PK.',
+        'Monstros dão relíquias: normal 2, elite 10 e guardião 25.',
+        'Baús de prata (comuns) dão de 8 a 15 relíquias. Baús dourados raros dão de 30 a 45, mas só abrem com a sala limpa.',
+        'O baú lendário fica no reliquário, no centro do mapa: 120 relíquias, mas só abre depois que os guardiões caírem.',
+        'Para abrir um baú, clique nele e fique perto por 3 segundos. Se levar dano, a abertura é cancelada.',
+        'Os baús e as armadilhas mudam de lugar a cada partida.',
+        'Armadilhas: espinhos, fogo, veneno e gelo (deixa preso por alguns segundos). O painel avisa antes de disparar e elas nunca matam.',
+        'Não dá para sair com /move nem por teleporte: a única saída é pelos portais.'
+      ] },
+      { tipo: 'secao', icone: 'swords', titulo: 'Roube as relíquias dos inimigos', texto: 'As relíquias ficam com você até a extração. <strong>Se você derrotar outro jogador, todas as relíquias dele passam para você</strong>: elas saem do corpo dele como bolas de luz dourada e entram no seu personagem, como um poder. Mas cuidado: o mesmo pode acontecer com você!' },
+      { tipo: 'lista', icone: 'gift', titulo: 'Portais de extração', itens: [
+        'No minuto 8, abrem 2 dos 4 portais de extração (sorteados entre os 4 cantos do mapa). O painel mostra quais estão abertos.',
+        'Nos últimos 3 minutos, todos os portais abrem.',
+        'Para sair, fique 8 segundos parado em cima do portal. Se você se mexer, levar dano ou atacar, a contagem recomeça.',
+        'Saiu pelo portal: as relíquias viram prêmio e você volta para Lorencia.',
+        'Morreu, desconectou ou o tempo acabou sem extrair: perde as relíquias da partida. Equipamento e inventário nunca são tocados.'
+      ] },
+      { tipo: 'recompensas', texto: 'Cada relíquia extraída vale 1 GP, que vai direto para a sua conta. Use o GP na Roleta GP: aperte V, clique em Roleta e escolha a aba Roleta GP. No fim de cada partida, os 3 melhores do ranking são anunciados no chat.', itens: [
+        { nome: '1 relíquia = 1 GP', imagem: 'img/noticias/recompensa-joias.png' }
+      ] },
+      { tipo: 'lista', icone: 'info', titulo: 'Painel na tela', itens: [
+        'Durante o evento aparece um painel no canto superior direito com a fase, o tempo, os jogadores vivos, as suas relíquias, baús, abates e os portais abertos.',
+        'Avisos importantes (armadilha, relíquias ganhas) aparecem no meio da tela.',
+        'Na extração, uma barra mostra quanto falta para sair.'
+      ] }
+    ]
+  },
+  {
     id: 'evento-covil-do-abismo',
     titulo: 'Novo Evento: Covil do Abismo',
     tipo: 'noticia', categoria: 'evento',
