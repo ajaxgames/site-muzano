@@ -16,6 +16,37 @@ window.MUZANO_DATA = window.MUZANO_DATA || {};
 
 MUZANO_DATA.noticias = [
   {
+    id: 'evento-covil-do-abismo',
+    titulo: 'Novo Evento: Covil do Abismo',
+    tipo: 'noticia', categoria: 'evento',
+    data: '2026-12-19T23:55', autor: 'ADM Ajax',
+    thumb: 'img/noticias/thumb-covil.png',
+    destaque: 'img/noticias/destaque-covil.png',
+    banner: 'img/noticias/banner-covil.png',
+    resumo: 'Um mapa novo cercado de lava e um boss diferente a cada vez! O Covil do Abismo acontece todos os dias, de 3 a 6 vezes, sem horário fixo: só quem está online vê o aviso. Level 5.000 e no mínimo 5 jogadores.',
+    conteudo: [
+      { tipo: 'paragrafo', texto: 'Chegou o <strong>Covil do Abismo</strong>, um mapa novo feito para batalhas contra bosses! Uma arena de pedra no meio de um rio de lava, iluminada por tochas, com um altar no centro onde o boss desperta. E aqui ninguém sabe quem vem: <strong>a cada evento nasce um boss diferente</strong>.' },
+      { tipo: 'periodo', inicio: 'Todos os dias, de 3 a 6 vezes por dia, em horários sorteados', termino: 'Cada luta dura no máximo 15 minutos', mapas: 'Covil do Abismo' },
+      { tipo: 'secao', icone: 'pin', titulo: 'Sem horário fixo: fique online!', imagem: 'img/noticias/print-covil.png', legenda: 'Covil do Abismo: a praça de chegada, a ponte sobre a lava e a arena do boss',
+        texto: 'O evento pode acontecer <strong>3, 4, 5 ou até 6 vezes no mesmo dia</strong>, e os horários mudam todo dia. Não tem agenda divulgada: <strong>para saber, tem que estar online</strong>. 5 minutos antes o servidor avisa no chat global e, na hora, a entrada abre por apenas <strong>1 minuto</strong>. É só digitar o comando que aparece no aviso.' },
+      { tipo: 'lista', icone: 'list', titulo: 'Quem pode participar', itens: [
+        'Ter level 5.000 ou mais.',
+        'Entrar pelo comando do aviso durante o minuto em que a entrada fica aberta.',
+        'O evento só começa com no mínimo 5 jogadores. Se não juntar 5, ele é cancelado e todo mundo volta para Lorencia.'
+      ] },
+      { tipo: 'lista', icone: 'swords', titulo: 'Como funciona', itens: [
+        'Quem entra aparece no lobby: a praça com o círculo mágico. Enquanto a entrada estiver aberta, ninguém sai de lá.',
+        'Quando o minuto acaba, o boss desperta no altar da arena e o lobby abre: atravesse a ponte sobre a lava e suba a rampa até a arena.',
+        'O boss é sorteado a cada evento e nunca repete o anterior. Pode ser o Balgass, a Medusa, a Phoenix of Darkness e outros.',
+        'Morreu? Você volta para o lobby e pode atravessar a ponte de novo para continuar a luta.',
+        'Vocês têm 15 minutos para derrotar o boss. Se o tempo acabar ou não sobrar ninguém, o boss vence e todos voltam para Lorencia.'
+      ] },
+      { tipo: 'recompensas', texto: 'Quando o boss cai, uma chuva de joias cai em volta do altar: são 50 joias (Bless, Soul, Chaos, Life e Creation) e qualquer participante pode pegar. Vocês têm 1 minuto para recolher tudo antes de voltar para Lorencia.', itens: [
+        { nome: '50 joias no chão', imagem: 'img/noticias/recompensa-joias.png' }
+      ] }
+    ]
+  },
+  {
     id: 'sistema-caido-territorio',
     titulo: 'Novo Sistema: Caído no Território',
     tipo: 'noticia', categoria: 'atualizacao',
