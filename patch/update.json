@@ -1,0 +1,682 @@
+{
+    "versao":  "1.0.4",
+    "data":  "2026-12-31T10:24:00",
+    "notas":  "MuZano 1.0.4: menu ESC, 10 aparencias, itens por genero",
+    "arquivos":  [
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_comandos.ozt",
+                         "tamanho":  16406,
+                         "md5":  "01a300ec600abcea13586a14c122297b"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_comandos_on.ozt",
+                         "tamanho":  16406,
+                         "md5":  "45a03f8dfdd759caf92b0b93c4d36e3b"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_config.ozt",
+                         "tamanho":  16406,
+                         "md5":  "4b01cff17019e0aa01e2017e607174b3"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_config_on.ozt",
+                         "tamanho":  16406,
+                         "md5":  "0d75cbf8c1cb64fe1b4b3fe3992479c0"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_controles.ozt",
+                         "tamanho":  16406,
+                         "md5":  "daee04de5ad321f420f28cbb0c5aa9e2"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_controles_on.ozt",
+                         "tamanho":  16406,
+                         "md5":  "cfdadd7edc8bfe0648234507c46bb181"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_equip.ozt",
+                         "tamanho":  16406,
+                         "md5":  "00e3a401a5632ded03d0ed5cb7e40df6"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_equip_on.ozt",
+                         "tamanho":  16406,
+                         "md5":  "0239014d31c033062731d6406cf9a98c"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_eventos.ozt",
+                         "tamanho":  16406,
+                         "md5":  "721b065497e3e42e74510c984a7d3acd"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_eventos_on.ozt",
+                         "tamanho":  16406,
+                         "md5":  "cc0f51c51cf7340fd5df6db9a297297f"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_graficos.ozt",
+                         "tamanho":  16406,
+                         "md5":  "f154b9454066b0b0ae547a64fa302bcb"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_graficos_on.ozt",
+                         "tamanho":  16406,
+                         "md5":  "7dae47f6e49035f973bdb128aa8b0e81"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_guilda.ozt",
+                         "tamanho":  16406,
+                         "md5":  "2df94ef7bc208f4810872f0c5553f9a1"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_guilda_on.ozt",
+                         "tamanho":  16406,
+                         "md5":  "909fc74b0bd7e4db03389e93d63382ad"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_habilidade.ozt",
+                         "tamanho":  16406,
+                         "md5":  "47944438e8cae9bfb213e4b351d21d6f"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_habilidade_on.ozt",
+                         "tamanho":  16406,
+                         "md5":  "fcf440ee69d399be7ebb23f79a37bfa5"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_inventario.ozt",
+                         "tamanho":  16406,
+                         "md5":  "b0c7fc84056f566d2962781db51a6868"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_inventario_on.ozt",
+                         "tamanho":  16406,
+                         "md5":  "4ce5b9555dd5e6efc182f9ef53c5acab"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_mapa.ozt",
+                         "tamanho":  16406,
+                         "md5":  "664826f554c39a8239d6724709abb109"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_mapa_on.ozt",
+                         "tamanho":  16406,
+                         "md5":  "c489cb9ad9b7b18250a33962fde93566"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_party.ozt",
+                         "tamanho":  16406,
+                         "md5":  "e6ca3d7dfb83ab9daad4db29b19f5c7d"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_party_on.ozt",
+                         "tamanho":  16406,
+                         "md5":  "7e08b7544a43da9d4796db16275acb3e"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_personagem.ozt",
+                         "tamanho":  16406,
+                         "md5":  "c94145e3d5f281a151656b312ceffa64"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_personagem_on.ozt",
+                         "tamanho":  16406,
+                         "md5":  "3ea16f5864f0726e4065baddd83d83dd"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_sair.ozt",
+                         "tamanho":  16406,
+                         "md5":  "00e171079e6a42cf5d7f376ad3d6f986"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_sair_on.ozt",
+                         "tamanho":  16406,
+                         "md5":  "687ea4393300bec5a748fa79a98f5227"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_selecao.ozt",
+                         "tamanho":  16406,
+                         "md5":  "9752a2f488bbbcc7d4f8aecca6c84372"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_selecao_on.ozt",
+                         "tamanho":  16406,
+                         "md5":  "cb975ecc66dedf1549981e707cb2df52"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_teleporte.ozt",
+                         "tamanho":  16406,
+                         "md5":  "87f4ad9075fa339b20bd66958442ee99"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_teleporte_on.ozt",
+                         "tamanho":  16406,
+                         "md5":  "f25d87a31c2450e570fd2e4ef0c86112"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_util.ozt",
+                         "tamanho":  16406,
+                         "md5":  "7ab926d4b0ca36d793dda89cb9366d21"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Interface/muzano_me_util_on.ozt",
+                         "tamanho":  16406,
+                         "md5":  "f9c8aefd177710213ef5bf5e3d9c03cf"
+                     },
+                     {
+                         "caminho":  "Data/Custom/ItemGenero.txt",
+                         "tamanho":  1082,
+                         "md5":  "5325f008849d681f059fac41971312b0"
+                     },
+                     {
+                         "caminho":  "Data/Logo/MuzNFF01_0.OZT",
+                         "tamanho":  131094,
+                         "md5":  "bb5453855b1b5f0fc5e7c56933ae8513"
+                     },
+                     {
+                         "caminho":  "Data/Logo/MuzNFF01_1.OZJ",
+                         "tamanho":  13191,
+                         "md5":  "cb5c0bfed935ee712599dc1f95c264ee"
+                     },
+                     {
+                         "caminho":  "Data/Logo/MuzNFF01_2.OZJ",
+                         "tamanho":  20393,
+                         "md5":  "d9c83533645e50ce2e55d06cc04219ba"
+                     },
+                     {
+                         "caminho":  "Data/Logo/MuzNFF02_0.OZT",
+                         "tamanho":  131094,
+                         "md5":  "d92ecec90c6363b36526d8d6f0303963"
+                     },
+                     {
+                         "caminho":  "Data/Logo/MuzNFF02_1.OZJ",
+                         "tamanho":  13392,
+                         "md5":  "8a55d7ee10b33cb0f5a75ad65248c649"
+                     },
+                     {
+                         "caminho":  "Data/Logo/MuzNFF02_2.OZJ",
+                         "tamanho":  24026,
+                         "md5":  "546ef173082309ad9be8f865a14bcf9b"
+                     },
+                     {
+                         "caminho":  "Data/Logo/MuzNFF02_4.OZT",
+                         "tamanho":  65558,
+                         "md5":  "23a7ca52a5c20e3b10e8e3e1a876bef1"
+                     },
+                     {
+                         "caminho":  "Data/Logo/MuzNFF04_0.OZT",
+                         "tamanho":  131094,
+                         "md5":  "7fb67da0ab9c3b0923a0cb2f85e8ac56"
+                     },
+                     {
+                         "caminho":  "Data/Logo/MuzNFF04_1.OZJ",
+                         "tamanho":  14527,
+                         "md5":  "f2fc903208e3716961786eaf71fbd909"
+                     },
+                     {
+                         "caminho":  "Data/Logo/MuzNFF04_2.OZJ",
+                         "tamanho":  23392,
+                         "md5":  "a4c7af21fa11aa58507422001d10e341"
+                     },
+                     {
+                         "caminho":  "Data/Logo/MuzNFF04_4.OZT",
+                         "tamanho":  65558,
+                         "md5":  "23a7ca52a5c20e3b10e8e3e1a876bef1"
+                     },
+                     {
+                         "caminho":  "Data/Logo/MuzNFF05_0.OZT",
+                         "tamanho":  131094,
+                         "md5":  "30e278b55daea725ddc1fc43ddb14c35"
+                     },
+                     {
+                         "caminho":  "Data/Logo/MuzNFF05_1.OZJ",
+                         "tamanho":  12303,
+                         "md5":  "bfb64875460f21a4a8799acc01cba734"
+                     },
+                     {
+                         "caminho":  "Data/Logo/MuzNFF05_2.OZJ",
+                         "tamanho":  20695,
+                         "md5":  "3ea2e86dd24ba293c8bdbbcc1bdce588"
+                     },
+                     {
+                         "caminho":  "Data/Logo/MuzNFF05_4.OZT",
+                         "tamanho":  65558,
+                         "md5":  "23a7ca52a5c20e3b10e8e3e1a876bef1"
+                     },
+                     {
+                         "caminho":  "Data/Logo/MuzNFM03_1.OZJ",
+                         "tamanho":  18430,
+                         "md5":  "74576b713ed1289825cda944740405a1"
+                     },
+                     {
+                         "caminho":  "Data/Logo/MuzNFM03_3.OZT",
+                         "tamanho":  262166,
+                         "md5":  "9e2d5d0aa0e66da7c705b867f8121779"
+                     },
+                     {
+                         "caminho":  "Data/Logo/MuzNFM03_4.OZJ",
+                         "tamanho":  4838,
+                         "md5":  "1571f1b19db180dd75ec3d70108c71b8"
+                     },
+                     {
+                         "caminho":  "Data/Logo/NewFaceF01.bmd",
+                         "tamanho":  421527,
+                         "md5":  "2790f817243c2442b94dd376704b9309"
+                     },
+                     {
+                         "caminho":  "Data/Logo/NewFaceF02.bmd",
+                         "tamanho":  421527,
+                         "md5":  "62b0777186f587dcc33227ea02e33792"
+                     },
+                     {
+                         "caminho":  "Data/Logo/NewFaceF04.bmd",
+                         "tamanho":  421527,
+                         "md5":  "0b3c3b358382e6e880cec3a672a981cc"
+                     },
+                     {
+                         "caminho":  "Data/Logo/NewFaceF05.bmd",
+                         "tamanho":  421527,
+                         "md5":  "250b0e233db8d5bc83d92436d5580e7e"
+                     },
+                     {
+                         "caminho":  "Data/Logo/NewFaceM03.bmd",
+                         "tamanho":  429877,
+                         "md5":  "fdbcbfa620ab76d79163313a325733b2"
+                     },
+                     {
+                         "caminho":  "Data/Player/ArmorClassF01.bmd",
+                         "tamanho":  13767,
+                         "md5":  "8071110819be40d92dd286212a9c2815"
+                     },
+                     {
+                         "caminho":  "Data/Player/ArmorClassF02.bmd",
+                         "tamanho":  13767,
+                         "md5":  "8b79d6f90f7537c09eaf58641667f8e3"
+                     },
+                     {
+                         "caminho":  "Data/Player/ArmorClassF04.bmd",
+                         "tamanho":  13767,
+                         "md5":  "448653d3639b121e1eb0c8df7a0337ea"
+                     },
+                     {
+                         "caminho":  "Data/Player/ArmorClassF05.bmd",
+                         "tamanho":  32639,
+                         "md5":  "7770f08904eccab4a1670d100aeffd68"
+                     },
+                     {
+                         "caminho":  "Data/Player/ArmorClassF201.bmd",
+                         "tamanho":  13376,
+                         "md5":  "0432f2d613c03834008327ef26ef5762"
+                     },
+                     {
+                         "caminho":  "Data/Player/ArmorClassF202.bmd",
+                         "tamanho":  13376,
+                         "md5":  "1586e3eaffd78938ddbfc7a9483b0714"
+                     },
+                     {
+                         "caminho":  "Data/Player/ArmorClassF301.bmd",
+                         "tamanho":  13376,
+                         "md5":  "abbbe03c44745e8586af195050dfb967"
+                     },
+                     {
+                         "caminho":  "Data/Player/ArmorClassF302.bmd",
+                         "tamanho":  13376,
+                         "md5":  "a1753de2229e671df1caded733450003"
+                     },
+                     {
+                         "caminho":  "Data/Player/ArmorClassF304.bmd",
+                         "tamanho":  13376,
+                         "md5":  "9559280dc9e1197374b0a65441b855df"
+                     },
+                     {
+                         "caminho":  "Data/Player/ArmorClassF305.bmd",
+                         "tamanho":  26644,
+                         "md5":  "c23f4b2626e348789b88b81d14a5dbf7"
+                     },
+                     {
+                         "caminho":  "Data/Player/ArmorClassM03.bmd",
+                         "tamanho":  16767,
+                         "md5":  "fbd9e5381b679dbe49c3159ef31f4d66"
+                     },
+                     {
+                         "caminho":  "Data/Player/ArmorClassM203.bmd",
+                         "tamanho":  16704,
+                         "md5":  "b5853fc2a3d758cd319125ead2850811"
+                     },
+                     {
+                         "caminho":  "Data/Player/ArmorClassM303.bmd",
+                         "tamanho":  16392,
+                         "md5":  "1bdddd3e757fa5a6dfb10b790897f600"
+                     },
+                     {
+                         "caminho":  "Data/Player/BootClassF01.bmd",
+                         "tamanho":  12159,
+                         "md5":  "ae5969400e34391c9af0652837a17c70"
+                     },
+                     {
+                         "caminho":  "Data/Player/BootClassF02.bmd",
+                         "tamanho":  12159,
+                         "md5":  "97f59679177b6bf48bf35c292aa8075b"
+                     },
+                     {
+                         "caminho":  "Data/Player/BootClassF04.bmd",
+                         "tamanho":  12159,
+                         "md5":  "41f8294311ddfe3010f2922f603a6046"
+                     },
+                     {
+                         "caminho":  "Data/Player/BootClassF05.bmd",
+                         "tamanho":  12159,
+                         "md5":  "7b6ae1a7481a65f154cecd3f4092d8bc"
+                     },
+                     {
+                         "caminho":  "Data/Player/BootClassF201.bmd",
+                         "tamanho":  14208,
+                         "md5":  "1b54647cac40b1f775fd84490dddd1da"
+                     },
+                     {
+                         "caminho":  "Data/Player/BootClassF202.bmd",
+                         "tamanho":  14208,
+                         "md5":  "ff072b34fe959ae14c55219efb4622e2"
+                     },
+                     {
+                         "caminho":  "Data/Player/BootClassF301.bmd",
+                         "tamanho":  14208,
+                         "md5":  "5199a8e9ec6e3db9445eca28ef819c36"
+                     },
+                     {
+                         "caminho":  "Data/Player/BootClassF302.bmd",
+                         "tamanho":  14208,
+                         "md5":  "dfc87cb516472b92013ee85b9b259a6b"
+                     },
+                     {
+                         "caminho":  "Data/Player/BootClassF304.bmd",
+                         "tamanho":  14208,
+                         "md5":  "39a4ccd4ce013d1e39b123f2d857fb55"
+                     },
+                     {
+                         "caminho":  "Data/Player/BootClassF305.bmd",
+                         "tamanho":  14208,
+                         "md5":  "e5a0783b6c81fff85c9115e8752204dd"
+                     },
+                     {
+                         "caminho":  "Data/Player/BootClassM03.bmd",
+                         "tamanho":  13807,
+                         "md5":  "27990a138ae3032ab1b0952823a8ba28"
+                     },
+                     {
+                         "caminho":  "Data/Player/BootClassM203.bmd",
+                         "tamanho":  20176,
+                         "md5":  "04f14e9292c0bd24030ab28aa930c6e2"
+                     },
+                     {
+                         "caminho":  "Data/Player/BootClassM303.bmd",
+                         "tamanho":  14048,
+                         "md5":  "63e3727e1b549d21e176fdee474b0941"
+                     },
+                     {
+                         "caminho":  "Data/Player/GloveClassF01.bmd",
+                         "tamanho":  14151,
+                         "md5":  "a75cafa01d57f32c6c00cf15eceeef3d"
+                     },
+                     {
+                         "caminho":  "Data/Player/GloveClassF02.bmd",
+                         "tamanho":  14151,
+                         "md5":  "808d7a8436acc2bab195e72eb8015170"
+                     },
+                     {
+                         "caminho":  "Data/Player/GloveClassF04.bmd",
+                         "tamanho":  14151,
+                         "md5":  "ac6c1e1d7ec821bd2c491204c3fb1a55"
+                     },
+                     {
+                         "caminho":  "Data/Player/GloveClassF05.bmd",
+                         "tamanho":  14151,
+                         "md5":  "bbcb859e70d14fe5bb6928103b2229d9"
+                     },
+                     {
+                         "caminho":  "Data/Player/GloveClassF201.bmd",
+                         "tamanho":  14088,
+                         "md5":  "6a3e697bdc49a23b0d94d3a3e2b52bc7"
+                     },
+                     {
+                         "caminho":  "Data/Player/GloveClassF202.bmd",
+                         "tamanho":  14088,
+                         "md5":  "ea364deee8e324d470618bfae9718c4d"
+                     },
+                     {
+                         "caminho":  "Data/Player/GloveClassF301.bmd",
+                         "tamanho":  14088,
+                         "md5":  "0414277aa5ed3b46996387753ef5100d"
+                     },
+                     {
+                         "caminho":  "Data/Player/GloveClassF302.bmd",
+                         "tamanho":  14088,
+                         "md5":  "2ceb2620cecf05ffda2497e2344d17d1"
+                     },
+                     {
+                         "caminho":  "Data/Player/GloveClassF304.bmd",
+                         "tamanho":  14088,
+                         "md5":  "a522d84c7450ec73dbf8629e56f001e1"
+                     },
+                     {
+                         "caminho":  "Data/Player/GloveClassF305.bmd",
+                         "tamanho":  14088,
+                         "md5":  "1fad7b853447e730803687df8c657ec9"
+                     },
+                     {
+                         "caminho":  "Data/Player/GloveClassM03.bmd",
+                         "tamanho":  14183,
+                         "md5":  "fa43c34172a99619296148c8c4697544"
+                     },
+                     {
+                         "caminho":  "Data/Player/GloveClassM203.bmd",
+                         "tamanho":  14120,
+                         "md5":  "c75caceea0ec3004a137d1c8a9b1bca4"
+                     },
+                     {
+                         "caminho":  "Data/Player/GloveClassM303.bmd",
+                         "tamanho":  14104,
+                         "md5":  "b21b5e7f498a731ce66d327590742ef7"
+                     },
+                     {
+                         "caminho":  "Data/Player/HelmClassF01.bmd",
+                         "tamanho":  14579,
+                         "md5":  "58e2d349f8ad1b6194147d65d8cd742d"
+                     },
+                     {
+                         "caminho":  "Data/Player/HelmClassF02.bmd",
+                         "tamanho":  14579,
+                         "md5":  "795840e779c849452b43a56e185da79b"
+                     },
+                     {
+                         "caminho":  "Data/Player/HelmClassF04.bmd",
+                         "tamanho":  17275,
+                         "md5":  "2b5a6a35f22460656949e22b06ba1c49"
+                     },
+                     {
+                         "caminho":  "Data/Player/HelmClassF05.bmd",
+                         "tamanho":  14579,
+                         "md5":  "1bd1f3edc14694dd6ef2df5da7b3927f"
+                     },
+                     {
+                         "caminho":  "Data/Player/HelmClassF201.bmd",
+                         "tamanho":  16436,
+                         "md5":  "253cbbd7221333dbeafb7b8fd4b2bd64"
+                     },
+                     {
+                         "caminho":  "Data/Player/HelmClassF202.bmd",
+                         "tamanho":  16436,
+                         "md5":  "a9952b656e1e175aa4febd5daadd728b"
+                     },
+                     {
+                         "caminho":  "Data/Player/HelmClassF301.bmd",
+                         "tamanho":  16436,
+                         "md5":  "6d2f2b7394df83779ee7ad6c280ab122"
+                     },
+                     {
+                         "caminho":  "Data/Player/HelmClassF302.bmd",
+                         "tamanho":  16436,
+                         "md5":  "20658fdc5bc3f22c4f1c27c1fbbdcab5"
+                     },
+                     {
+                         "caminho":  "Data/Player/HelmClassF304.bmd",
+                         "tamanho":  16436,
+                         "md5":  "077878fab5035baefb6a47e57e69d4e9"
+                     },
+                     {
+                         "caminho":  "Data/Player/HelmClassF305.bmd",
+                         "tamanho":  16436,
+                         "md5":  "ca3f23e328c034ec324e098ed1b6c4e8"
+                     },
+                     {
+                         "caminho":  "Data/Player/HelmClassM03.bmd",
+                         "tamanho":  16063,
+                         "md5":  "d117d3e3553a9eb687c3f9b08632211b"
+                     },
+                     {
+                         "caminho":  "Data/Player/HelmClassM203.bmd",
+                         "tamanho":  16040,
+                         "md5":  "d3ee05588c4dbb58542e08214be9621e"
+                     },
+                     {
+                         "caminho":  "Data/Player/HelmClassM303.bmd",
+                         "tamanho":  21252,
+                         "md5":  "ba6c31eeb9e215c28731136ca20b9686"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCorpoF01.OZJ",
+                         "tamanho":  23008,
+                         "md5":  "53c75b7ccab3a9b510392c83fa966506"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCorpoF02.OZJ",
+                         "tamanho":  25561,
+                         "md5":  "bf01ae4e2de5136dcd3cd7db67ebe6ed"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCorpoF04.OZJ",
+                         "tamanho":  26520,
+                         "md5":  "968bcd5d9e70e54f0b4adb28de048eae"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCorpoF05.OZJ",
+                         "tamanho":  25326,
+                         "md5":  "58077c575731770df8ca160d8096e523"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCorpoF201.OZJ",
+                         "tamanho":  26882,
+                         "md5":  "9c1f42468ec5fab39668b29be49a611a"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCorpoF202.OZJ",
+                         "tamanho":  27356,
+                         "md5":  "e41db751eeaa270a5afb7c9fe06abdf3"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCorpoF301.OZJ",
+                         "tamanho":  27541,
+                         "md5":  "e10f5bffbc9580ddcf3c61a0cf3cae68"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCorpoF302.OZJ",
+                         "tamanho":  30413,
+                         "md5":  "52e4629c75eaf62bf7a0b984f4ab27a7"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCorpoF304.OZJ",
+                         "tamanho":  29739,
+                         "md5":  "0538003ee69af41272fe78b52b882616"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCorpoF305.OZJ",
+                         "tamanho":  27562,
+                         "md5":  "2db9d784c896acceb0c590d46062e021"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCorpoM03.OZJ",
+                         "tamanho":  23814,
+                         "md5":  "25422e97be717edcf45a8a1a7fe61e74"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCorpoM203.OZJ",
+                         "tamanho":  23416,
+                         "md5":  "6512a0e037316479156c33d731dda52d"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCorpoM303.OZJ",
+                         "tamanho":  27186,
+                         "md5":  "7152bc8d4cacd52f5f70603e1365dd0a"
+                     },
+                     {
+                         "caminho":  "Data/Player/PantClassF01.bmd",
+                         "tamanho":  13011,
+                         "md5":  "3a942f8d32991294e615648d043ad517"
+                     },
+                     {
+                         "caminho":  "Data/Player/PantClassF02.bmd",
+                         "tamanho":  13011,
+                         "md5":  "d64fa317e5e30162209d177219177cc9"
+                     },
+                     {
+                         "caminho":  "Data/Player/PantClassF04.bmd",
+                         "tamanho":  13011,
+                         "md5":  "5b94db76a4e6b6d66ed6fff398288282"
+                     },
+                     {
+                         "caminho":  "Data/Player/PantClassF05.bmd",
+                         "tamanho":  13011,
+                         "md5":  "60f8824f493c8846cb7d6713cd4a476a"
+                     },
+                     {
+                         "caminho":  "Data/Player/PantClassF201.bmd",
+                         "tamanho":  12948,
+                         "md5":  "2e482dbaab3760e40c4bcbf704d04414"
+                     },
+                     {
+                         "caminho":  "Data/Player/PantClassF202.bmd",
+                         "tamanho":  12948,
+                         "md5":  "9f077feb635ab6e77174383a94c12743"
+                     },
+                     {
+                         "caminho":  "Data/Player/PantClassF301.bmd",
+                         "tamanho":  12948,
+                         "md5":  "f92695b12d3c29dbd38fec22aba7c4e3"
+                     },
+                     {
+                         "caminho":  "Data/Player/PantClassF302.bmd",
+                         "tamanho":  12948,
+                         "md5":  "26f0cd752a44f9a290ea6ea60108d93d"
+                     },
+                     {
+                         "caminho":  "Data/Player/PantClassF304.bmd",
+                         "tamanho":  12948,
+                         "md5":  "d8ee73357c7c73247bceee4c5416b127"
+                     },
+                     {
+                         "caminho":  "Data/Player/PantClassF305.bmd",
+                         "tamanho":  22020,
+                         "md5":  "630ca83f976fb917ddcf57f74923f0f4"
+                     },
+                     {
+                         "caminho":  "Data/Player/PantClassM03.bmd",
+                         "tamanho":  13959,
+                         "md5":  "b96ceb5f81d49f3eb92cd01990c46c9c"
+                     },
+                     {
+                         "caminho":  "Data/Player/PantClassM203.bmd",
+                         "tamanho":  13896,
+                         "md5":  "8841a94e012497948f716abbc404224f"
+                     },
+                     {
+                         "caminho":  "Data/Player/PantClassM303.bmd",
+                         "tamanho":  11348,
+                         "md5":  "e35ff3f31696fa2f92e7a35080164c4f"
+                     },
+                     {
+                         "caminho":  "main.exe",
+                         "tamanho":  8106496,
+                         "md5":  "9431e517dab98999938b15459018479c"
+                     }
+                 ]
+}

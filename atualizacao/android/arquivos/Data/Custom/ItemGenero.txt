@@ -1,0 +1,15 @@
+// ItemGenero.txt - MuZano 1.0.4: quem pode USAR/EQUIPAR cada item (opcional)
+// Servidor: GameServer\Data\Item\ItemGenero.txt | Cliente: Data\Custom\ItemGenero.txt (mesmo conteudo)
+//
+// Formato: Section Index Gender [ModeloMasc ModeloFem]
+//   Section 0..15, Index 0..511 (os mesmos do Item.txt)
+//   Gender  0 = masculino e feminino | 1 = so masculino | 2 = so feminino
+//   Modelos (opcionais, os dois juntos): * = modelo do proprio item, ou Data\...\arquivo.bmd (arquivo NOVO, ate 59 caracteres)
+// Item fora deste arquivo = regras atuais, exatamente. Posse, bau, comercio e venda continuam livres.
+// Linha invalida e ignorada com log [ItemGenero] linha N. Recarga: menu Reload Item ou Lua MuzReloadItemGenero().
+// Modalidade A (um ID para os dois): 7 60 0 Data\Item\MuzKit\ArmorKitM.bmd Data\Item\MuzKit\ArmorKitF.bmd
+// Modalidade B (IDs separados):      7 61 1 * *      e      7 62 2 * *
+// Preco, estoque e disponibilidade: por ID, nas lojas/shopping de sempre (este arquivo nao tem preco nem estoque).
+//
+// (vazio: nenhum item restrito nesta versao)
+end
