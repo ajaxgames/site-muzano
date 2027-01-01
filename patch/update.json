@@ -1,7 +1,7 @@
 {
-    "versao":  "1.0.6.1",
-    "data":  "2027-01-01T17:27:46",
-    "notas":  "MuZano 1.0.6.1: conexao direta com o servidor oficial (VPS). Inclui a 1.0.6 (dois aneis, menu ESC no centro) e a 1.0.5",
+    "versao":  "1.0.6.2",
+    "data":  "2027-01-01T17:49:43",
+    "notas":  "MuZano 1.0.6.2: o jogo informa a plataforma (Windows/Android) ao servidor. Inclui a 1.0.6.1 (conexao direta com a VPS), a 1.0.6 e a 1.0.5",
     "arquivos":  [
                      {
                          "caminho":  "Data/Custom/Config.zano",
@@ -177,6 +177,11 @@
                          "caminho":  "Data/Custom/Lua/CharacterSystem/CharacterList.lua",
                          "tamanho":  17017,
                          "md5":  "54a8955869a03751641688f8ef25bfb0"
+                     },
+                     {
+                         "caminho":  "Data/Custom/Lua/Manager/Systems/MuzanoPing.lua",
+                         "tamanho":  1689,
+                         "md5":  "966d2faa7bd8f30a083d3b3716917389"
                      },
                      {
                          "caminho":  "Data/Logo/MuzNFF01_0.OZT",
