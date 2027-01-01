@@ -16,6 +16,60 @@ window.MUZANO_DATA = window.MUZANO_DATA || {};
 
 MUZANO_DATA.noticias = [
   {
+    id: 'atualizacao-1-0-5-personagens-femininos',
+    titulo: 'Atualização 1.0.5: Personagens Femininos e Evolução Automática',
+    tipo: 'noticia', categoria: 'atualizacao',
+    data: '2027-01-01T00:40', autor: 'ADM Ajax',
+    thumb: 'img/noticias/thumb-femininas.png',
+    destaque: 'img/noticias/destaque-femininas.png',
+    banner: 'img/noticias/banner-femininas.png',
+    resumo: 'Agora as cinco classes têm versão feminina, com corpo, rosto, cabelo e magias próprios. Além disso, a evolução passa a ser automática no level 100 e os novos personagens começam com 100 pontos para distribuir.',
+    conteudo: [
+      { tipo: 'paragrafo', texto: 'A <strong>atualização 1.0.5</strong> traz as <strong>personagens femininas</strong> para todas as classes do MuZano: <strong>Dark Wizard, Dark Knight, Elfa, Magic Gladiator e Dark Lord</strong>. Na criação do personagem, é só escolher o gênero: a aparência, o retrato e as magias acompanham a sua escolha.' },
+      { tipo: 'secao', icone: 'list', titulo: 'Cinco classes, dois gêneros', imagem: 'img/noticias/print-femininas-10.png', legenda: 'Os 10 personagens: masculino e feminino de cada classe',
+        texto: 'As personagens femininas ganharam corpo, rosto, mãos e cabelo novos, com proporções mais naturais e as roupas da própria classe. A Elfa também foi renovada. As texturas dos dez personagens ficaram mais nítidas e o brilho branco exagerado do cabelo do Dark Lord foi removido.' },
+      { tipo: 'lista', icone: 'list', titulo: 'Retratos por gênero', itens: [
+        'O retrato da janela de atributos (C) mostra o rosto certo da classe e do gênero.',
+        'Vale também para o painel do celular e para a seleção de personagens.',
+        'O retrato continua certo depois da evolução.'
+      ] },
+      { tipo: 'secao', icone: 'swords', titulo: 'Magias femininas', imagem: 'img/noticias/print-femininas-magia.png', legenda: 'Electric Spike: Dark Lord masculino à esquerda e feminino à direita',
+        texto: 'As personagens femininas lançam as magias com efeitos próprios: cores diferentes, brilhos, pétalas, rastro da arma e poses de conjuração. A Elfa e a Dark Lord ganharam os efeitos mais marcantes. <strong>É só visual:</strong> dano, alcance, velocidade, consumo de mana e tempo de recarga continuam iguais aos do masculino.' },
+      { tipo: 'lista', icone: 'swords', titulo: 'Evolução automática no level 100', itens: [
+        'O comando /evo foi removido.',
+        'Ao chegar ao level 100, o personagem evolui sozinho: Dark Wizard vira Soul Master, Dark Knight vira Blade Knight e Elfa vira Muse Elf.',
+        'Quem já passou do level 100 sem evoluir evolui automaticamente na próxima vez que entrar no jogo.',
+        'Uma mensagem de parabéns avisa quando a evolução acontece.',
+        'Gênero, equipamentos, atributos, habilidades e progresso são mantidos, e a evolução nunca se repete.'
+      ] },
+      { tipo: 'lista', icone: 'list', titulo: 'Novos personagens', itens: [
+        'Todo personagem novo começa no level 1, com todos os atributos em 0 e 100 pontos para distribuir como quiser.',
+        'Personagens que já existem não mudam.'
+      ] }
+    ]
+  },
+  {
+    id: 'muzano-mobile',
+    titulo: 'MuZano Mobile: jogue também no celular',
+    tipo: 'noticia', categoria: 'novidade',
+    data: '2027-01-01T00:35', autor: 'ADM Ajax',
+    thumb: 'img/noticias/thumb-mobile.png',
+    destaque: 'img/noticias/destaque-mobile.png',
+    banner: 'img/noticias/banner-mobile.png',
+    resumo: 'O MuZano chegou ao Android! Jogue no celular com a mesma conta e os mesmos personagens do PC, no mesmo servidor, com controles de toque e atualização automática.',
+    conteudo: [
+      { tipo: 'paragrafo', texto: 'O <strong>MuZano Mobile</strong> chegou! Agora você pode jogar no <strong>celular Android</strong> com a <strong>mesma conta e os mesmos personagens</strong> do PC, no mesmo servidor e junto com quem está no computador.' },
+      { tipo: 'secao', icone: 'pin', titulo: 'Feito para a tela do celular', imagem: 'img/noticias/print-mobile.png', legenda: 'MuZano Mobile no Android',
+        texto: 'O jogo tem controles de toque: direcional para andar, botões de habilidades e poções, painel de HP, MP, SD e AG com o retrato do personagem, além de acesso às janelas do jogo.' },
+      { tipo: 'lista', icone: 'list', titulo: 'Destaques', itens: [
+        'Mesma conta, mesmos personagens e mesmo servidor do PC.',
+        'Atualização automática: ao abrir, o aplicativo baixa sozinho os arquivos novos do jogo.',
+        'Leve e pensado para celulares intermediários.',
+        'Compatível com Android 8.0 ou superior.'
+      ] }
+    ]
+  },
+  {
     id: 'evento-labirinto-dos-condenados',
     titulo: 'Novo Evento: Labirinto dos Condenados',
     tipo: 'noticia', categoria: 'evento',
@@ -377,6 +431,6 @@ MUZANO_DATA.noticias = [
 
 /* Notícias curtas que aparecem na home ao lado do destaque */
 MUZANO_DATA.noticiasHome = [
-  { titulo: 'Evento de Bônus +400% de Experiência', data: '2026-12-01T10:00', thumb: 'img/noticias/thumb-bonus-exp.png', link: 'noticias.html' },
-  { titulo: 'Invasão do Kundun Confira os horários!', data: '2026-11-30T10:00', thumb: 'img/noticias/thumb-kundun.png', link: 'noticias.html' }
+  { titulo: 'Atualização 1.0.5: Personagens Femininos e Evolução Automática', data: '2027-01-01T00:40', thumb: 'img/noticias/thumb-femininas.png', link: 'noticia.html?id=atualizacao-1-0-5-personagens-femininos' },
+  { titulo: 'MuZano Mobile: jogue também no celular', data: '2027-01-01T00:35', thumb: 'img/noticias/thumb-mobile.png', link: 'noticia.html?id=muzano-mobile' }
 ];
