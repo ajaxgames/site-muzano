@@ -1,7 +1,7 @@
 {
-    "versao":  "1.0.4",
-    "data":  "2026-12-31T10:24:00",
-    "notas":  "MuZano 1.0.4: menu ESC, 10 aparencias, itens por genero",
+    "versao":  "1.0.6",
+    "data":  "2027-01-01T14:03:28",
+    "notas":  "MuZano 1.0.6: dois aneis no inventario (um de cada lado), menu ESC sempre abre no centro. Inclui a 1.0.5: personagens femininos novos, texturas mais nitidas, retratos por genero, magias femininas",
     "arquivos":  [
                      {
                          "caminho":  "Data/Custom/Interface/muzano_me_comandos.ozt",
@@ -169,6 +169,11 @@
                          "md5":  "5325f008849d681f059fac41971312b0"
                      },
                      {
+                         "caminho":  "Data/Custom/Lua/CharacterSystem/CharacterList.lua",
+                         "tamanho":  17017,
+                         "md5":  "54a8955869a03751641688f8ef25bfb0"
+                     },
+                     {
                          "caminho":  "Data/Logo/MuzNFF01_0.OZT",
                          "tamanho":  131094,
                          "md5":  "bb5453855b1b5f0fc5e7c56933ae8513"
@@ -285,53 +290,68 @@
                      },
                      {
                          "caminho":  "Data/Player/ArmorClassF01.bmd",
-                         "tamanho":  13767,
-                         "md5":  "8071110819be40d92dd286212a9c2815"
+                         "tamanho":  38636,
+                         "md5":  "b8f67c79d5be431759b471a22efee89e"
                      },
                      {
                          "caminho":  "Data/Player/ArmorClassF02.bmd",
-                         "tamanho":  13767,
-                         "md5":  "8b79d6f90f7537c09eaf58641667f8e3"
+                         "tamanho":  38636,
+                         "md5":  "bdca0b2b75c2201715c91f0ed666815f"
+                     },
+                     {
+                         "caminho":  "Data/Player/ArmorClassF03.bmd",
+                         "tamanho":  38636,
+                         "md5":  "a4e340924883c7e2392280a862813812"
                      },
                      {
                          "caminho":  "Data/Player/ArmorClassF04.bmd",
-                         "tamanho":  13767,
-                         "md5":  "448653d3639b121e1eb0c8df7a0337ea"
+                         "tamanho":  38636,
+                         "md5":  "e7836e5d756447503583857cbf6c168b"
                      },
                      {
                          "caminho":  "Data/Player/ArmorClassF05.bmd",
-                         "tamanho":  32639,
-                         "md5":  "7770f08904eccab4a1670d100aeffd68"
+                         "tamanho":  57622,
+                         "md5":  "c630c88ef8d4585f638898a94d9d0547"
                      },
                      {
                          "caminho":  "Data/Player/ArmorClassF201.bmd",
-                         "tamanho":  13376,
-                         "md5":  "0432f2d613c03834008327ef26ef5762"
+                         "tamanho":  38636,
+                         "md5":  "26d3c29836c3bbbe04de1c2b959c630a"
                      },
                      {
                          "caminho":  "Data/Player/ArmorClassF202.bmd",
-                         "tamanho":  13376,
-                         "md5":  "1586e3eaffd78938ddbfc7a9483b0714"
+                         "tamanho":  38636,
+                         "md5":  "e4644e61290a1239031c9711c43db5df"
+                     },
+                     {
+                         "caminho":  "Data/Player/ArmorClassF203.bmd",
+                         "tamanho":  38636,
+                         "md5":  "d7d146ca6d94057937a90444ea38ee7e"
                      },
                      {
                          "caminho":  "Data/Player/ArmorClassF301.bmd",
-                         "tamanho":  13376,
-                         "md5":  "abbbe03c44745e8586af195050dfb967"
+                         "tamanho":  49236,
+                         "md5":  "bb0abfd32cbf0e92a5fde085cfc7e7ed"
                      },
                      {
                          "caminho":  "Data/Player/ArmorClassF302.bmd",
-                         "tamanho":  13376,
-                         "md5":  "a1753de2229e671df1caded733450003"
+                         "tamanho":  49236,
+                         "md5":  "21268b669f4b8ae931f436133e8813b6"
+                     },
+                     {
+                         "caminho":  "Data/Player/ArmorClassF303.bmd",
+                         "tamanho":  49236,
+                         "md5":  "b26724d4bd4e7974c58c41c6d35bcd80"
                      },
                      {
                          "caminho":  "Data/Player/ArmorClassF304.bmd",
-                         "tamanho":  13376,
-                         "md5":  "9559280dc9e1197374b0a65441b855df"
+                         "tamanho":  49236,
+                         "md5":  "2c6880b779a1a1b064fa51e7716d914c"
                      },
                      {
                          "caminho":  "Data/Player/ArmorClassF305.bmd",
-                         "tamanho":  26644,
-                         "md5":  "c23f4b2626e348789b88b81d14a5dbf7"
+                         "tamanho":  61054,
+                         "md5":  "fd4edd6bf55eeff16c557d339ea44d4b"
                      },
                      {
                          "caminho":  "Data/Player/ArmorClassM03.bmd",
@@ -350,53 +370,68 @@
                      },
                      {
                          "caminho":  "Data/Player/BootClassF01.bmd",
-                         "tamanho":  12159,
-                         "md5":  "ae5969400e34391c9af0652837a17c70"
+                         "tamanho":  19224,
+                         "md5":  "b163e9a55c7f0393eeb01d6be924cb43"
                      },
                      {
                          "caminho":  "Data/Player/BootClassF02.bmd",
-                         "tamanho":  12159,
-                         "md5":  "97f59679177b6bf48bf35c292aa8075b"
+                         "tamanho":  19224,
+                         "md5":  "4aa93aee2c32b2ae7e15698454fb501b"
+                     },
+                     {
+                         "caminho":  "Data/Player/BootClassF03.bmd",
+                         "tamanho":  19224,
+                         "md5":  "3c06502e238a816c6fc816e892767306"
                      },
                      {
                          "caminho":  "Data/Player/BootClassF04.bmd",
-                         "tamanho":  12159,
-                         "md5":  "41f8294311ddfe3010f2922f603a6046"
+                         "tamanho":  19224,
+                         "md5":  "e3b0daa87b54fec38ee0c79a4af3d2f6"
                      },
                      {
                          "caminho":  "Data/Player/BootClassF05.bmd",
-                         "tamanho":  12159,
-                         "md5":  "7b6ae1a7481a65f154cecd3f4092d8bc"
+                         "tamanho":  19224,
+                         "md5":  "06362169b127a57974b189b2ac0662e9"
                      },
                      {
                          "caminho":  "Data/Player/BootClassF201.bmd",
-                         "tamanho":  14208,
-                         "md5":  "1b54647cac40b1f775fd84490dddd1da"
+                         "tamanho":  19224,
+                         "md5":  "203c58c83a3edb5375c4e7e62aaac44d"
                      },
                      {
                          "caminho":  "Data/Player/BootClassF202.bmd",
-                         "tamanho":  14208,
-                         "md5":  "ff072b34fe959ae14c55219efb4622e2"
+                         "tamanho":  19224,
+                         "md5":  "c99f31f5dd6df96a295d0cc43f8a755f"
+                     },
+                     {
+                         "caminho":  "Data/Player/BootClassF203.bmd",
+                         "tamanho":  19224,
+                         "md5":  "74bc74e41b3b34ae39ce5fe8dc93b731"
                      },
                      {
                          "caminho":  "Data/Player/BootClassF301.bmd",
-                         "tamanho":  14208,
-                         "md5":  "5199a8e9ec6e3db9445eca28ef819c36"
+                         "tamanho":  23152,
+                         "md5":  "2537789b3ccd54283091810e0b6d106c"
                      },
                      {
                          "caminho":  "Data/Player/BootClassF302.bmd",
-                         "tamanho":  14208,
-                         "md5":  "dfc87cb516472b92013ee85b9b259a6b"
+                         "tamanho":  23152,
+                         "md5":  "b4eae1405d29f3a69cca15cd20dbfa5e"
+                     },
+                     {
+                         "caminho":  "Data/Player/BootClassF303.bmd",
+                         "tamanho":  23152,
+                         "md5":  "0e708cd5faa4cacd0fa75b26047afcba"
                      },
                      {
                          "caminho":  "Data/Player/BootClassF304.bmd",
-                         "tamanho":  14208,
-                         "md5":  "39a4ccd4ce013d1e39b123f2d857fb55"
+                         "tamanho":  23152,
+                         "md5":  "06208c5b04b860c54a7519680123a799"
                      },
                      {
                          "caminho":  "Data/Player/BootClassF305.bmd",
-                         "tamanho":  14208,
-                         "md5":  "e5a0783b6c81fff85c9115e8752204dd"
+                         "tamanho":  23152,
+                         "md5":  "a9352f4938175c5ba6b310d6ae161c45"
                      },
                      {
                          "caminho":  "Data/Player/BootClassM03.bmd",
@@ -415,53 +450,68 @@
                      },
                      {
                          "caminho":  "Data/Player/GloveClassF01.bmd",
-                         "tamanho":  14151,
-                         "md5":  "a75cafa01d57f32c6c00cf15eceeef3d"
+                         "tamanho":  35256,
+                         "md5":  "51daf2b951e0ab1626030796bd8afa07"
                      },
                      {
                          "caminho":  "Data/Player/GloveClassF02.bmd",
-                         "tamanho":  14151,
-                         "md5":  "808d7a8436acc2bab195e72eb8015170"
+                         "tamanho":  35256,
+                         "md5":  "51bda448b05679f324c80cd4884ffee0"
+                     },
+                     {
+                         "caminho":  "Data/Player/GloveClassF03.bmd",
+                         "tamanho":  35256,
+                         "md5":  "fd69bd229559e7162da335e636121b56"
                      },
                      {
                          "caminho":  "Data/Player/GloveClassF04.bmd",
-                         "tamanho":  14151,
-                         "md5":  "ac6c1e1d7ec821bd2c491204c3fb1a55"
+                         "tamanho":  35256,
+                         "md5":  "6e3c5c1db35d10da4624426fc7bb7949"
                      },
                      {
                          "caminho":  "Data/Player/GloveClassF05.bmd",
-                         "tamanho":  14151,
-                         "md5":  "bbcb859e70d14fe5bb6928103b2229d9"
+                         "tamanho":  35256,
+                         "md5":  "4ec79f4eac5d345f3d74f814d7873e67"
                      },
                      {
                          "caminho":  "Data/Player/GloveClassF201.bmd",
-                         "tamanho":  14088,
-                         "md5":  "6a3e697bdc49a23b0d94d3a3e2b52bc7"
+                         "tamanho":  35256,
+                         "md5":  "408a055cdb553e74f2963818d7099d7c"
                      },
                      {
                          "caminho":  "Data/Player/GloveClassF202.bmd",
-                         "tamanho":  14088,
-                         "md5":  "ea364deee8e324d470618bfae9718c4d"
+                         "tamanho":  35256,
+                         "md5":  "bce188234994db128bc1d90fcb5f908a"
+                     },
+                     {
+                         "caminho":  "Data/Player/GloveClassF203.bmd",
+                         "tamanho":  35256,
+                         "md5":  "5cdfbf7b8d8d75e5765caa23f6070507"
                      },
                      {
                          "caminho":  "Data/Player/GloveClassF301.bmd",
-                         "tamanho":  14088,
-                         "md5":  "0414277aa5ed3b46996387753ef5100d"
+                         "tamanho":  31316,
+                         "md5":  "10a09f164b5c50ef8fbcdca7c377272c"
                      },
                      {
                          "caminho":  "Data/Player/GloveClassF302.bmd",
-                         "tamanho":  14088,
-                         "md5":  "2ceb2620cecf05ffda2497e2344d17d1"
+                         "tamanho":  31316,
+                         "md5":  "a5aa9332bab8d0f831f351fc8565668b"
+                     },
+                     {
+                         "caminho":  "Data/Player/GloveClassF303.bmd",
+                         "tamanho":  31316,
+                         "md5":  "80b28cdd87bd256eed1466328d3e4968"
                      },
                      {
                          "caminho":  "Data/Player/GloveClassF304.bmd",
-                         "tamanho":  14088,
-                         "md5":  "a522d84c7450ec73dbf8629e56f001e1"
+                         "tamanho":  31316,
+                         "md5":  "960c646540233fb578843455a9359065"
                      },
                      {
                          "caminho":  "Data/Player/GloveClassF305.bmd",
-                         "tamanho":  14088,
-                         "md5":  "1fad7b853447e730803687df8c657ec9"
+                         "tamanho":  31316,
+                         "md5":  "94ef0b22dd8c64966f83663ca2a36f74"
                      },
                      {
                          "caminho":  "Data/Player/GloveClassM03.bmd",
@@ -480,53 +530,68 @@
                      },
                      {
                          "caminho":  "Data/Player/HelmClassF01.bmd",
-                         "tamanho":  14579,
-                         "md5":  "58e2d349f8ad1b6194147d65d8cd742d"
+                         "tamanho":  47354,
+                         "md5":  "8b787b17fe3c70344a5daddaa15cf1e3"
                      },
                      {
                          "caminho":  "Data/Player/HelmClassF02.bmd",
-                         "tamanho":  14579,
-                         "md5":  "795840e779c849452b43a56e185da79b"
+                         "tamanho":  47354,
+                         "md5":  "55be847da69675064c7d7c28a7b60195"
+                     },
+                     {
+                         "caminho":  "Data/Player/HelmClassF03.bmd",
+                         "tamanho":  50324,
+                         "md5":  "0ae2ad1787141df142fdd980d3f49dec"
                      },
                      {
                          "caminho":  "Data/Player/HelmClassF04.bmd",
-                         "tamanho":  17275,
-                         "md5":  "2b5a6a35f22460656949e22b06ba1c49"
+                         "tamanho":  50620,
+                         "md5":  "051038d91387cf1e3aba481af13dd650"
                      },
                      {
                          "caminho":  "Data/Player/HelmClassF05.bmd",
-                         "tamanho":  14579,
-                         "md5":  "1bd1f3edc14694dd6ef2df5da7b3927f"
+                         "tamanho":  47354,
+                         "md5":  "074f1c64e19df65bb33f7d0e4b9c365a"
                      },
                      {
                          "caminho":  "Data/Player/HelmClassF201.bmd",
-                         "tamanho":  16436,
-                         "md5":  "253cbbd7221333dbeafb7b8fd4b2bd64"
+                         "tamanho":  47354,
+                         "md5":  "3bfe8783c4895d989435f4d0e40502b5"
                      },
                      {
                          "caminho":  "Data/Player/HelmClassF202.bmd",
-                         "tamanho":  16436,
-                         "md5":  "a9952b656e1e175aa4febd5daadd728b"
+                         "tamanho":  47354,
+                         "md5":  "ee0b4d1fa7b6ac2cb11d9f0a0028cd2b"
+                     },
+                     {
+                         "caminho":  "Data/Player/HelmClassF203.bmd",
+                         "tamanho":  50324,
+                         "md5":  "d520b25ab1d2c9af2226071d6302aea4"
                      },
                      {
                          "caminho":  "Data/Player/HelmClassF301.bmd",
-                         "tamanho":  16436,
-                         "md5":  "6d2f2b7394df83779ee7ad6c280ab122"
+                         "tamanho":  47234,
+                         "md5":  "1d9c350147badd04c129d1e8653ebbf1"
                      },
                      {
                          "caminho":  "Data/Player/HelmClassF302.bmd",
-                         "tamanho":  16436,
-                         "md5":  "20658fdc5bc3f22c4f1c27c1fbbdcab5"
+                         "tamanho":  47234,
+                         "md5":  "c01fcc297a3491070f5de12fc17a0edb"
+                     },
+                     {
+                         "caminho":  "Data/Player/HelmClassF303.bmd",
+                         "tamanho":  50204,
+                         "md5":  "4ad454c91018b06eae1ef15d016c3b7f"
                      },
                      {
                          "caminho":  "Data/Player/HelmClassF304.bmd",
-                         "tamanho":  16436,
-                         "md5":  "077878fab5035baefb6a47e57e69d4e9"
+                         "tamanho":  47234,
+                         "md5":  "68ad868709dd28008dfe189f337647c7"
                      },
                      {
                          "caminho":  "Data/Player/HelmClassF305.bmd",
-                         "tamanho":  16436,
-                         "md5":  "ca3f23e328c034ec324e098ed1b6c4e8"
+                         "tamanho":  47234,
+                         "md5":  "8e80956a0f68fa88d3b3a8745758bd3b"
                      },
                      {
                          "caminho":  "Data/Player/HelmClassM03.bmd",
@@ -544,54 +609,134 @@
                          "md5":  "ba6c31eeb9e215c28731136ca20b9686"
                      },
                      {
+                         "caminho":  "Data/Player/MuzCabeloF01.OZT",
+                         "tamanho":  16406,
+                         "md5":  "54fb76ff5050d2f5d47b247658d63c22"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCabeloF02.OZT",
+                         "tamanho":  16406,
+                         "md5":  "8a5a2b084142d5fd10684fbc411c24dc"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCabeloF03.OZT",
+                         "tamanho":  16406,
+                         "md5":  "1dc665fac1afec0058ad8f5c51690b07"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCabeloF04.OZT",
+                         "tamanho":  16406,
+                         "md5":  "a73a7125b8d90f2613f7047711ed6543"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCabeloF05.OZT",
+                         "tamanho":  16406,
+                         "md5":  "788826a14f676983870ba3352b1575a9"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCabeloF201.OZT",
+                         "tamanho":  16406,
+                         "md5":  "54fb76ff5050d2f5d47b247658d63c22"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCabeloF202.OZT",
+                         "tamanho":  16406,
+                         "md5":  "8a5a2b084142d5fd10684fbc411c24dc"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCabeloF203.OZT",
+                         "tamanho":  16406,
+                         "md5":  "1dc665fac1afec0058ad8f5c51690b07"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCabeloF301.OZT",
+                         "tamanho":  16406,
+                         "md5":  "41aa210028aa6c34b00cade5933b1e31"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCabeloF302.OZT",
+                         "tamanho":  16406,
+                         "md5":  "71473b721022629fd7bb4deb067c74b5"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCabeloF303.OZT",
+                         "tamanho":  16406,
+                         "md5":  "ba4fac22b689a1719043aa26cdaaaab0"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCabeloF304.OZT",
+                         "tamanho":  16406,
+                         "md5":  "8437c31d96500b76a04aba3e5187c836"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCabeloF305.OZT",
+                         "tamanho":  16406,
+                         "md5":  "ff41ac0568cea16c8ac0806b2a77a0db"
+                     },
+                     {
                          "caminho":  "Data/Player/MuzCorpoF01.OZJ",
-                         "tamanho":  23008,
-                         "md5":  "53c75b7ccab3a9b510392c83fa966506"
+                         "tamanho":  20904,
+                         "md5":  "cba94ee5403920d8427a1ebd85a19540"
                      },
                      {
                          "caminho":  "Data/Player/MuzCorpoF02.OZJ",
-                         "tamanho":  25561,
-                         "md5":  "bf01ae4e2de5136dcd3cd7db67ebe6ed"
+                         "tamanho":  23605,
+                         "md5":  "6891986fc80618f12f45e10cf6318d35"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCorpoF03.OZJ",
+                         "tamanho":  24245,
+                         "md5":  "5164089e93c02762735699b137c45089"
                      },
                      {
                          "caminho":  "Data/Player/MuzCorpoF04.OZJ",
-                         "tamanho":  26520,
-                         "md5":  "968bcd5d9e70e54f0b4adb28de048eae"
+                         "tamanho":  23589,
+                         "md5":  "ff6b914b564f589aebe24a0caf0f77a6"
                      },
                      {
                          "caminho":  "Data/Player/MuzCorpoF05.OZJ",
-                         "tamanho":  25326,
-                         "md5":  "58077c575731770df8ca160d8096e523"
+                         "tamanho":  19951,
+                         "md5":  "a04c895bc5b5a61f932884b6ab4b32aa"
                      },
                      {
                          "caminho":  "Data/Player/MuzCorpoF201.OZJ",
-                         "tamanho":  26882,
-                         "md5":  "9c1f42468ec5fab39668b29be49a611a"
+                         "tamanho":  20628,
+                         "md5":  "185b15524c12e3822e4633607ae6f37a"
                      },
                      {
                          "caminho":  "Data/Player/MuzCorpoF202.OZJ",
-                         "tamanho":  27356,
-                         "md5":  "e41db751eeaa270a5afb7c9fe06abdf3"
+                         "tamanho":  23651,
+                         "md5":  "f8b85a3625a25392c11582f1856c47ac"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCorpoF203.OZJ",
+                         "tamanho":  25309,
+                         "md5":  "02c3e14c54ecaeb45d85fa34c897b51b"
                      },
                      {
                          "caminho":  "Data/Player/MuzCorpoF301.OZJ",
-                         "tamanho":  27541,
-                         "md5":  "e10f5bffbc9580ddcf3c61a0cf3cae68"
+                         "tamanho":  22785,
+                         "md5":  "e25407ea9c764ec27e523d535c3dbb59"
                      },
                      {
                          "caminho":  "Data/Player/MuzCorpoF302.OZJ",
-                         "tamanho":  30413,
-                         "md5":  "52e4629c75eaf62bf7a0b984f4ab27a7"
+                         "tamanho":  24941,
+                         "md5":  "907b9b1c4ec0348720181417ef99c2ab"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzCorpoF303.OZJ",
+                         "tamanho":  30504,
+                         "md5":  "9c388d6412fb9a991b120f1f70e56858"
                      },
                      {
                          "caminho":  "Data/Player/MuzCorpoF304.OZJ",
-                         "tamanho":  29739,
-                         "md5":  "0538003ee69af41272fe78b52b882616"
+                         "tamanho":  25853,
+                         "md5":  "d5101a4debcd9328765b4e25dfa3aeef"
                      },
                      {
                          "caminho":  "Data/Player/MuzCorpoF305.OZJ",
-                         "tamanho":  27562,
-                         "md5":  "2db9d784c896acceb0c590d46062e021"
+                         "tamanho":  21425,
+                         "md5":  "8fa651ae9bba0a504574a47e4f0ef164"
                      },
                      {
                          "caminho":  "Data/Player/MuzCorpoM03.OZJ",
@@ -609,54 +754,104 @@
                          "md5":  "7152bc8d4cacd52f5f70603e1365dd0a"
                      },
                      {
+                         "caminho":  "Data/Player/MuzExtraF03H.OZJ",
+                         "tamanho":  771,
+                         "md5":  "7164153ce53a7cfa6f42c42ddf17ce83"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzExtraF04H.OZJ",
+                         "tamanho":  1972,
+                         "md5":  "ba443a07271a185023027a5996b96c29"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzExtraF05A.OZJ",
+                         "tamanho":  4952,
+                         "md5":  "4e93e9aa11b190d99167e54aae1b8659"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzExtraF203H.OZJ",
+                         "tamanho":  771,
+                         "md5":  "7164153ce53a7cfa6f42c42ddf17ce83"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzExtraF303H.OZJ",
+                         "tamanho":  771,
+                         "md5":  "7164153ce53a7cfa6f42c42ddf17ce83"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzExtraF305A.OZJ",
+                         "tamanho":  5021,
+                         "md5":  "4ac9a1dd8314382560e939e935854ccd"
+                     },
+                     {
+                         "caminho":  "Data/Player/MuzExtraF305P.OZJ",
+                         "tamanho":  3675,
+                         "md5":  "f912be4b7bbca039d570871145fafcad"
+                     },
+                     {
                          "caminho":  "Data/Player/PantClassF01.bmd",
-                         "tamanho":  13011,
-                         "md5":  "3a942f8d32991294e615648d043ad517"
+                         "tamanho":  38088,
+                         "md5":  "fdeca41f44b74517c3d93da05d84d2c8"
                      },
                      {
                          "caminho":  "Data/Player/PantClassF02.bmd",
-                         "tamanho":  13011,
-                         "md5":  "d64fa317e5e30162209d177219177cc9"
+                         "tamanho":  38088,
+                         "md5":  "47600cdd47dd567bdb58057e3250dc74"
+                     },
+                     {
+                         "caminho":  "Data/Player/PantClassF03.bmd",
+                         "tamanho":  38088,
+                         "md5":  "c535207b9cc3c021f136fc8d7b28c47d"
                      },
                      {
                          "caminho":  "Data/Player/PantClassF04.bmd",
-                         "tamanho":  13011,
-                         "md5":  "5b94db76a4e6b6d66ed6fff398288282"
+                         "tamanho":  38088,
+                         "md5":  "2ad72bf77d8c379d3031889ebda1fc3b"
                      },
                      {
                          "caminho":  "Data/Player/PantClassF05.bmd",
-                         "tamanho":  13011,
-                         "md5":  "60f8824f493c8846cb7d6713cd4a476a"
+                         "tamanho":  38088,
+                         "md5":  "a7022a54781696cd35253bca6edebbbd"
                      },
                      {
                          "caminho":  "Data/Player/PantClassF201.bmd",
-                         "tamanho":  12948,
-                         "md5":  "2e482dbaab3760e40c4bcbf704d04414"
+                         "tamanho":  38088,
+                         "md5":  "82546eedfc3741063953678d80806088"
                      },
                      {
                          "caminho":  "Data/Player/PantClassF202.bmd",
-                         "tamanho":  12948,
-                         "md5":  "9f077feb635ab6e77174383a94c12743"
+                         "tamanho":  38088,
+                         "md5":  "1d1059eb110fc9370e5e08e72d6da0d7"
+                     },
+                     {
+                         "caminho":  "Data/Player/PantClassF203.bmd",
+                         "tamanho":  38088,
+                         "md5":  "03d43c1c013a9f02d12bef1a1a9489cf"
                      },
                      {
                          "caminho":  "Data/Player/PantClassF301.bmd",
-                         "tamanho":  12948,
-                         "md5":  "f92695b12d3c29dbd38fec22aba7c4e3"
+                         "tamanho":  28248,
+                         "md5":  "a83e4b676e69818541ca5a166a109b64"
                      },
                      {
                          "caminho":  "Data/Player/PantClassF302.bmd",
-                         "tamanho":  12948,
-                         "md5":  "26f0cd752a44f9a290ea6ea60108d93d"
+                         "tamanho":  28248,
+                         "md5":  "4df88d8f7cd82067104275cd68722aa2"
+                     },
+                     {
+                         "caminho":  "Data/Player/PantClassF303.bmd",
+                         "tamanho":  28248,
+                         "md5":  "8d127775a5c92bbc63ca5fef815b8619"
                      },
                      {
                          "caminho":  "Data/Player/PantClassF304.bmd",
-                         "tamanho":  12948,
-                         "md5":  "d8ee73357c7c73247bceee4c5416b127"
+                         "tamanho":  28248,
+                         "md5":  "4927ec4e7d13deabf6156e2d66e0e753"
                      },
                      {
                          "caminho":  "Data/Player/PantClassF305.bmd",
-                         "tamanho":  22020,
-                         "md5":  "630ca83f976fb917ddcf57f74923f0f4"
+                         "tamanho":  40002,
+                         "md5":  "80d63dce010840164196abb89c20a37f"
                      },
                      {
                          "caminho":  "Data/Player/PantClassM03.bmd",
@@ -675,8 +870,8 @@
                      },
                      {
                          "caminho":  "main.exe",
-                         "tamanho":  8106496,
-                         "md5":  "9431e517dab98999938b15459018479c"
+                         "tamanho":  8121856,
+                         "md5":  "8c073ff6dd0e78d822d5430fe6305f48"
                      }
                  ]
 }
