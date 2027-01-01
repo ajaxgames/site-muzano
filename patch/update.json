@@ -1,8 +1,13 @@
 {
-    "versao":  "1.0.6",
-    "data":  "2027-01-01T14:03:28",
-    "notas":  "MuZano 1.0.6: dois aneis no inventario (um de cada lado), menu ESC sempre abre no centro. Inclui a 1.0.5: personagens femininos novos, texturas mais nitidas, retratos por genero, magias femininas",
+    "versao":  "1.0.6.1",
+    "data":  "2027-01-01T17:27:46",
+    "notas":  "MuZano 1.0.6.1: conexao direta com o servidor oficial (VPS). Inclui a 1.0.6 (dois aneis, menu ESC no centro) e a 1.0.5",
     "arquivos":  [
+                     {
+                         "caminho":  "Data/Custom/Config.zano",
+                         "tamanho":  816,
+                         "md5":  "8ed64d8eb58ff603cf7cd0ada7608456"
+                     },
                      {
                          "caminho":  "Data/Custom/Interface/muzano_me_comandos.ozt",
                          "tamanho":  16406,
